@@ -26,7 +26,7 @@
 
 <p>The <cite>SuggestionField</cite> component is an input component that shows a list of suggestions based
     on user input and completes user input right in the input field. It has a similar functionality to <a
-            href="/display/OF/DropDownField+2.x" title="DropDownField 2.x">DropDownField</a>, but unlike
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">DropDownField</a>, but unlike
     <cite>DropDownField</cite> it looks like a plain text field. You can create a multi-column drop-down
     list and embed JSF components into it.</p>
 
@@ -316,17 +316,17 @@
 <p>The <cite>SuggestionField</cite> component lets you specify a suggestion list to be displayed in multiple columns.
     The list of columns is specified using the <u>&lt;o:column&gt;</u> tags within the <u>&lt;o:suggestionField&gt;</u>
     tag. Child components of the <u>&lt;o:column&gt;</u> tag are used to render each cell of the current item just like
-    in the <a href="/display/OF/DataTable+2.x" title="DataTable 2.x">DataTable 2.x</a> component. As in case of
+    in the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x" title="DataTable 2.x">DataTable 2.x</a> component. As in case of
     specifying child components described in the previous section, you should use a request-scope variable referring to
     the current item data in order for child components to display different data for each respective item.</p>
 
-<p>You can specify the <a href="/display/OF/DataTable+2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
-    <a href="/display/OF/DataTable+2.x#DataTable2.x-ColumnStyles">styles</a> and <a
-            href="/display/OF/DataTable+2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
+<p>You can specify the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
+    <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-ColumnStyles">styles</a> and <a
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
     tag. Also, the <u>&lt;o:column&gt;</u> tag has the <b>width</b>, <b>align</b> and <b>valign</b> attributes that are
     rendered onto the <u>&lt;col&gt;</u> tag of the respective column. In addition, it is possible to group several
     columns using the <u>&lt;o:columnGroup&gt;</u> tag and add additional group headers. For more details about the <u>
-        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="/display/OF/DataTable+2.x"
+        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x"
                                                                                title="DataTable 2.x">DataTable 2.x</a>
     component documentation.</p>
 

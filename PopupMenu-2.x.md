@@ -85,7 +85,7 @@
     processing on the server by default, so if you'd like to include some particular components into the Ajax
     request, for their data to be available during action execution or be saved through bindings, you can specify
     the <b>execute</b> attribute. Like the <b>action</b> attribute, this attribute is specified as a space-delimited
-    list of component Ids in the same way as for the <cite><a href="/display/OF/Ajax+2.x"
+    list of component Ids in the same way as for the <cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax+2.x"
                                                               title="Ajax 2.x">Ajax</a></cite>
     component.</p>
 

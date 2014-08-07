@@ -156,7 +156,7 @@
     steps:</p>
 
 <p>1. Attach the OpenFaces library to your project by following the instructions in the <a
-        href="/display/OF/Installation+and+Configuration+2.x#InstallationandConfiguration2.x-Installation">Installation</a>
+        href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Installation+and+Configuration+2.x#InstallationandConfiguration2.x-Installation">Installation</a>
     section.</p>
 
 <p>2. Set the application-scope context parameter <b>org.openfaces.validation.clientValidation</b> to <i>"onSubmit"</i>

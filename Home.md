@@ -1,3 +1,5 @@
+Welcome to the OpenFaces wiki!<br>
+
 <p><a name="ComponentsIndex2.x-borderlayoutpanel"></a><br>
     <b>BorderLayoutPanel</b><br>
     MARKTAG <u>&lt;o:borderLayoutPanel&gt;</u></p>

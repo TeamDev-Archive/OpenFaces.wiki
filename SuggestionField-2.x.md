@@ -31,11 +31,11 @@
     list and embed JSF components into it.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/suggestionField_closed.gif?version=1&amp;modificationDate=1290511170722"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/1-suggestionField_closed.gif"
         style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/suggestionField.gif?version=1&amp;modificationDate=1290511170734"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/2-suggestionField.gif"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/suggestionfield/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -143,23 +143,13 @@
 <ul>
     <li>Combine the two aforementioned approaches by specifying the <u>&lt;o:dropDownItem&gt;</u> and <u>&lt;o:dropDownItems&gt;</u>
         tags in any order you need.
-        <div class="panelMacro">
-            <table class="noteMacro">
-                <colgroup>
-                    <col width="24">
-                    <col>
-                </colgroup>
-                <tbody>
-                <tr>
-                    <td valign="top"><img src="/images/icons/emoticons/warning.gif" width="16" height="16"
-                                          align="absmiddle" alt="" border="0"></td>
-                    <td>You can specify only non-null item value objects in any approach you use to specify suggestion
+
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    You can specify only non-null item value objects in any approach you use to specify suggestion
                         list items.
-                    </td>
-                </tr>
-                </tbody>
-            </table>
-        </div>
+</blockquote>
+
         <p>A value of the <cite>SuggestionField</cite> component can be maintained using the <b>value</b> attribute of
             <u>&lt;o:dropDownItems&gt;</u> tag. The usage of this attribute is similar to that in standard JSF input
             components such as <u>&lt;h:inputText&gt;</u> or <u>&lt;h:selectOneMenu&gt;</u>. This attribute should be
@@ -686,7 +676,9 @@
     </table>
 </div>
 
-<blockquote>All style attributes for a multi-column suggestion list should be specified as the CSS "border" property
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    All style attributes for a multi-column suggestion list should be specified as the CSS "border" property
     but without the prefix "border:".
 </blockquote>
 

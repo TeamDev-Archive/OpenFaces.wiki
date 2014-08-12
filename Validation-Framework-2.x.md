@@ -1463,7 +1463,7 @@
             <th class="confluenceTh"> <pre> Type </pre></th>
             <th class="confluenceTh"> <pre>EL support</pre></th>
             <th class="confluenceTh"> <pre>Default value</pre></th>
-            <th class="confluenceTh"> Description</th>
+            <th class="confluenceTh"> <pre>        Description           </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>pattern</b></td>
@@ -1532,7 +1532,7 @@
             <th class="confluenceTh"> <pre> Type </pre></th>
             <th class="confluenceTh"> <pre>EL support</pre></th>
             <th class="confluenceTh"> <pre>Default value</pre></th>
-            <th class="confluenceTh"> Description</th>
+            <th class="confluenceTh"> <pre>        Description           </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>summary</b></td>
@@ -1590,7 +1590,7 @@
             <th class="confluenceTh"> <pre> Type </pre></th>
             <th class="confluenceTh"> <pre>EL support</pre></th>
             <th class="confluenceTh"> <pre>Default value</pre></th>
-            <th class="confluenceTh"> Description</th>
+            <th class="confluenceTh"> <pre>        Description           </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>summary</b></td>
@@ -1648,7 +1648,7 @@
             <th class="confluenceTh"> <pre> Type </pre></th>
             <th class="confluenceTh"> <pre>EL support</pre></th>
             <th class="confluenceTh"> <pre>Default value</pre></th>
-            <th class="confluenceTh"> Description</th>
+            <th class="confluenceTh"> <pre>        Description           </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>for</b></td>
@@ -1764,7 +1764,7 @@
             <th class="confluenceTh"> <pre> Type </pre></th>
             <th class="confluenceTh"> <pre>EL support</pre></th>
             <th class="confluenceTh"> <pre>Default value</pre></th>
-            <th class="confluenceTh"> Description</th>
+            <th class="confluenceTh"> <pre>        Description           </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>value</b></td>

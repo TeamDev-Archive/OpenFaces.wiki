@@ -25,7 +25,7 @@
 
 <p><span class="image-wrap" style="">
     <img
-            src="/download/attachments/1704014/selectonemenu.png?version=1&amp;modificationDate=1343994341293"
+            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/1-main.png"
             style="border: 1px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/selectonemenu/" class="external-link" rel="nofollow">Online Demo</a></p>
 
@@ -43,7 +43,9 @@
 </ul>
 
 
-<blockquote>This documentation page is under construction
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    This documentation page is under construction
 </blockquote>
 <h4><a name="SelectOneMenu2.x%28Incomplete%29-SupportingallfeaturesofthestandardSelectOneMenucomponent"></a>Supporting
     all features of the standard SelectOneMenu component</h4>
@@ -225,9 +227,9 @@
     value in selected value field. Below you can see results of using tag with <b>itemPresentationColumn</b>
     attribute and without it<br>
         <span class="image-wrap" style=""><img
-                src="/download/attachments/1704014/with_prescol.png?version=1&amp;modificationDate=1344244041455"
+                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/2.png"
                 style="border: 1px solid black"></span> <span class="image-wrap" style=""><img
-            src="/download/attachments/1704014/without_prescol.png?version=1&amp;modificationDate=1344244030905"
+            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/3-without_prescol.png"
             style="border: 1px solid black"></span></p>
 
 <h4><a name="SelectOneMenu2.x%28Incomplete%29-AutoSuggestiondifference"></a>Auto-Suggestion difference</h4>
@@ -237,7 +239,9 @@
     the <b>value</b> attribute of f:selectItem. If you are using non-string value for selectItem, filtering will be
     applied on toString() method of object or on the getAsString() method of jsf converter if you specified it.</p>
 
-<blockquote>You can fully remove suggestions from component, by setting suggestioMode attribute to none. It also
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    You can fully remove suggestions from component, by setting suggestioMode attribute to none. It also
     fully remove input field which show on element double click.
 </blockquote>
 

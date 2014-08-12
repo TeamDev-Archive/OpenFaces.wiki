@@ -18,7 +18,7 @@
     field and the attached increase/decrease buttons.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/spinner.png?version=1&amp;modificationDate=1290511170730"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/spinner/1-main.png"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/spinner/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -117,7 +117,7 @@
     </div>
 </div>
 <p>The result spinner will look as follows: <span class="image-wrap" style=""><img
-        src="/download/attachments/1704020/currencyPattern.gif?version=1&amp;modificationDate=1290691814017"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/spinner/2-currencyPattern.gif"
         style="border: 0px solid black"></span></p>
 
 <div class="code panel" style="border-width: 1px;">
@@ -132,7 +132,7 @@
     </div>
 </div>
 <p>The browser will display it as follows: <span class="image-wrap" style=""><img
-        src="/download/attachments/1704020/percentType.gif?version=1&amp;modificationDate=1290691816525"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/spinner/3-percentType.gif"
         style="border: 0px solid black"></span></p>
 
 <p>Please note that <b>maxFractionDigits</b>, <b>maxIntegerDigits</b>, <b>minFractionDigits</b>,

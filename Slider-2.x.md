@@ -18,7 +18,7 @@
     handle, bar, ticks and ticks labels, text field and increase/decrease buttons, which can add-on.</p>
 
 <p><span class="image-wrap" style="">
-    <img src="/download/attachments/1703957/slider.png?version=1&amp;modificationDate=1290511170726"
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/main.png"
          style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/slider/" class="external-link" rel="nofollow">Online Demo</a></p>
 
@@ -127,7 +127,7 @@
 </div>
 
 <p>The result slider will look as follows: <span class="image-wrap" style=""><img
-        src="/download/attachments/1704018/currencyPattern.gif?version=1&amp;modificationDate=1290691723402"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/2-currencyPattern.gif"
         style="border: 0px solid black"></span></p>
 
 <p>Please note that <b>maxIntegerDigits</b> and <b>minIntegerDigits</b> attributes are not supported currently. Only an
@@ -292,23 +292,23 @@
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>getValue()</tt></td>
+            <td class="confluenceTd">getValue()</td>
             <td class="confluenceTd"> Returns the currently edited value or <i>null</i> if no number is currently
                 entered.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>setValue(value)</tt></td>
+            <td class="confluenceTd">setValue(value)</td>
             <td class="confluenceTd"> Sets the current value for the Slider component.</td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>increaseValue()</tt></td>
+            <td class="confluenceTd">increaseValue()</td>
             <td class="confluenceTd"> Increases the current <cite>Slider</cite>'s value by the current <b>minorTickSpacing</b>
                 value, which is identical to pressing the increase button.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>decreaseValue()</tt></td>
+            <td class="confluenceTd">decreaseValue()</td>
             <td class="confluenceTd"> Increases the current <cite>Slider</cite>'s value by the current <b>minorTickSpacing</b>
                 value, which is identical to pressing the decrease button.
             </td>

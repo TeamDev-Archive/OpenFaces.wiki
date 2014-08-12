@@ -26,7 +26,7 @@
 
 <p><span class="image-wrap" style="">
     <img
-            src="/download/attachments/1703957/twoListSelection.png?version=1&amp;modificationDate=1290511215215"
+            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/twoListSelection.png"
             style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/twolistselection/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -201,7 +201,9 @@
         </tbody>
     </table>
 
-    <blockquote> An item can also be moved to the other list by double-clicking on it.
+    <blockquote>
+        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    An item can also be moved to the other list by double-clicking on it.
     </blockquote>
 </div>
 

@@ -355,7 +355,7 @@ Welcome to the OpenFaces wiki!<br>
                 displayed in a tool-tip.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/hintLabel.png?version=1&amp;modificationDate=1290511067424"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/hintLabel.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/HintLabel+2.x" title="HintLabel 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online
@@ -379,7 +379,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/inputtext.png?version=1&amp;modificationDate=1290511067417"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/InputText+2.x" title="InputText 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/inputtext/" class="external-link" rel="nofollow">Online
@@ -402,7 +402,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/inputtextarea.png?version=1&amp;modificationDate=1290511094311"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/inputtextarea.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/InputTextarea+2.x" title="InputTextarea 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/inputtextarea/" class="external-link" rel="nofollow">Online
@@ -426,7 +426,7 @@ Welcome to the OpenFaces wiki!<br>
             switching or Ajax-based page switching.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/layeredpane.jpg?version=1&amp;modificationDate=1290511094315"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/layeredpane.jpg"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LayeredPane+2.x" title="LayeredPane 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/layeredPane/" class="external-link" rel="nofollow">Online
@@ -447,7 +447,7 @@ Welcome to the OpenFaces wiki!<br>
                 LED volume meter and resource meter used in Windows Task Manager.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/level-indicator-default-horizontal.png?version=1&amp;modificationDate=1290511094319"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/1-main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LevelIndicator+2.x" title="LevelIndicator 2.x">Documentation</a></p></td>
     </tr>
@@ -468,7 +468,7 @@ Welcome to the OpenFaces wiki!<br>
                 component on the client side.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/popupLayer.png?version=1&amp;modificationDate=1290511121607"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/popupLayer.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/PopupLayer+2.x" title="PopupLayer 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/popuplayer/" class="external-link" rel="nofollow">Online
@@ -493,7 +493,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/popupmenu.png?version=1&amp;modificationDate=1290511121611"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/popupmenu.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/PopupMenu+2.x" title="PopupMenu 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/popupmenu/" class="external-link" rel="nofollow">Online
@@ -516,7 +516,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/selectbooleancheckbox.png?version=1&amp;modificationDate=1290511121615"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectbooleancheckbox.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/SelectBooleanCheckbox+2.x" title="SelectBooleanCheckbox 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/selectbooleancheckbox/" class="external-link"
@@ -539,7 +539,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/selectmanycheckbox.png?version=1&amp;modificationDate=1290511121603"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectmanycheckbox.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/SelectManyCheckbox+2.x" title="SelectManyCheckbox 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/selectmanycheckbox/" class="external-link" rel="nofollow">Online
@@ -562,7 +562,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/selectoneradio.png?version=1&amp;modificationDate=1290511121597"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectOneRadio/selectoneradio-main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/SelectOneRadio+2.x" title="SelectOneRadio 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/selectoneradio/" class="external-link" rel="nofollow">Online
@@ -586,7 +586,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/slider.png?version=1&amp;modificationDate=1290511170726"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Slider+2.x" title="Slider 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/slider/" class="external-link" rel="nofollow">Online
@@ -608,7 +608,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/spinner.png?version=1&amp;modificationDate=1290511170730"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/spinner/1-main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Spinner+2.x" title="Spinner 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/spinner/" class="external-link" rel="nofollow">Online
@@ -631,11 +631,11 @@ Welcome to the OpenFaces wiki!<br>
                 can create a multi-column drop-down list and embed JSF components into it.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/suggestionField_closed.gif?version=1&amp;modificationDate=1290511170722"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/1-suggestionField_closed.gif"
                     style="border: 0px solid black"></span></p>
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/suggestionField.gif?version=1&amp;modificationDate=1290511170734"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/suggestionField/2-suggestionField.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/SuggestionField+2.x" title="SuggestionField 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/suggestionfield/" class="external-link" rel="nofollow">Online
@@ -659,7 +659,7 @@ Welcome to the OpenFaces wiki!<br>
                 individual elements.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/tabbedPane.gif?version=1&amp;modificationDate=1290511170715"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabbedPane/1-main.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/TabbedPane+2.x" title="TabbedPane 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/tabbedpane/" class="external-link" rel="nofollow">Online
@@ -683,7 +683,7 @@ Welcome to the OpenFaces wiki!<br>
                 can't be used because of special layout or some other reason.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/tabSet.gif?version=1&amp;modificationDate=1290511215204"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tabSet/1-main.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/TabSet+2.x" title="TabSet 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/tabset/" class="external-link" rel="nofollow">Online
@@ -707,7 +707,7 @@ Welcome to the OpenFaces wiki!<br>
                 nodes on the client or server side.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/treeTable.png?version=1&amp;modificationDate=1290511215210"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/1-main.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/TreeTable+2.x" title="TreeTable 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/treetable/" class="external-link" rel="nofollow">Online
@@ -730,7 +730,7 @@ Welcome to the OpenFaces wiki!<br>
                 standard <tt>HtmlSelectManyListbox</tt> it also allows the user to reorder the selected items.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/twoListSelection.png?version=1&amp;modificationDate=1290511215215"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/twoListSelection.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/TwoListSelection+2.x" title="TwoListSelection 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/twolistselection/" class="external-link" rel="nofollow">Online
@@ -753,7 +753,7 @@ Welcome to the OpenFaces wiki!<br>
                 buttons in the caption.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/window.png?version=1&amp;modificationDate=1290511231951"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/window.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Window+2.x" title="Window 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/window/" class="external-link" rel="nofollow">Online

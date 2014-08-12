@@ -10,12 +10,12 @@
     </ul>
 </div>
 <p>TOCEND</p>
-        
+
 <p>The <cite>InputTextarea</cite> component supports all of the features of the standard JSF InputTextarea
     component and extends it with some additional features like rollover and focused styles and prompt text
     (is displayed when component's value is empty).</p>
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/inputtextarea.png?version=1&amp;modificationDate=1290511094311"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/inputtextarea.png"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/inputtextarea/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -138,14 +138,14 @@
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>getValue()</tt></td>
+            <td class="confluenceTd"><pre>getValue()</pre></td>
             <td class="confluenceTd"> Returns a text currently entered in the <cite>InputTextarea</cite> component on
                 which this function is invoked. This function should be used instead of the usual <tt>value</tt> field
                 to get a correct result in case when prompt text is used.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>setValue(text)</tt></td>
+            <td class="confluenceTd"><pre>setValue(text)</pre></td>
             <td class="confluenceTd"> Sets a text for the <cite>InputTextarea</cite> component. This function should be
                 used instead of the usual <tt>value</tt> field assignment to get correct results in case when prompt
                 text is used.

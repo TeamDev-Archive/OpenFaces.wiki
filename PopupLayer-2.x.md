@@ -277,7 +277,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh">Method</th>
+            <th class="confluenceTh"><pre>     Method     </pre> </th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -293,7 +293,7 @@
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><pre> showCentered() </pre></td>
+            <td class="confluenceTd"><tt>showCentered()</tt></td>
             <td class="confluenceTd"> Shows the <cite>PopupLayer</cite> component in the center of the browser window.
             </td>
         </tr>

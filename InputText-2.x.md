@@ -12,23 +12,15 @@
 </div>
 <p>TOCEND</p>
 
-<table class="sectionMacro" border="0" cellpadding="5" cellspacing="0" width="100%">
-    <tbody>
-    <tr>
-        <td class="confluenceTd" valign="top" width="60%">
-            <p>The <cite>InputText</cite> component supports all of the features of the standard JSF InputText
-                component and extends it with some additional features like rollover and focused styles and
-                prompt
-                text (is displayed when component's value is empty).</p></td>
-        <td class="confluenceTd" valign="top" width="40%">
-            <p>
-                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png">
-                <br>
-                <a href="http://www.openfaces.org/demo/inputtext/" class="external-link" rel="nofollow">Online
-                    Demo</a></p></td>
-    </tr>
-    </tbody>
-</table>
+
+<p>The <cite>InputText</cite> component supports all of the features of the standard JSF InputText
+    component and extends it with some additional features like rollover and focused styles and
+    prompt
+    text (is displayed when component's value is empty).</p>
+<p>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png">
+    <br>
+    <a href="http://www.openfaces.org/demo/inputtext/" class="external-link" rel="nofollow">Online Demo</a></p>
 
 <h4><a name="InputText2.x-KeyFeatures"></a>Key Features</h4>
 
@@ -70,7 +62,8 @@
 </div>
 
 <p>And here is the result:<br>
-        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/1-promptText.gif"><br class="atl-forced-newline">
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/1-promptText.gif"><br
+            class="atl-forced-newline">
     Once you focus this component, the prompt text disappears for you to enter the text. If you leave the text
     field
     without entering the text, the prompt will be displayed again.</p>
@@ -169,7 +162,9 @@
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd"><pre>getValue()</pre></td>
+            <td class="confluenceTd">
+                <pre>getValue()</pre>
+            </td>
             <td class="confluenceTd"> Returns a text currently entered in the <cite>InputText</cite> component
                 on
                 which this function is invoked. This function should be used instead of the usual <tt>value</tt>
@@ -177,7 +172,9 @@
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><pre>setValue(text)</pre></td>
+            <td class="confluenceTd">
+                <pre>setValue(text)</pre>
+            </td>
             <td class="confluenceTd"> Sets a text for the <cite>InputText</cite> component. This function should
                 be
                 used instead of the usual <tt>value</tt> field assignment to get correct results in case when

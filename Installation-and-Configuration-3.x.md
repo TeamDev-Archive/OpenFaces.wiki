@@ -282,7 +282,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> <pre>                   Parameter                   </pre></th>
+            <th class="confluenceTh"> <pre>                    Parameter                    </pre></th>
             <th class="confluenceTh"><pre>                  Description                  </pre></th>
         </tr>
         <tr>

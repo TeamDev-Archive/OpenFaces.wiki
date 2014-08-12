@@ -560,13 +560,13 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Part of component</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
-            <th class="confluenceTh"> Rollover style attributes</th>
-            <th class="confluenceTh"> Rollover class attributes</th>
-            <th class="confluenceTh"> Focused style attributes</th>
-            <th class="confluenceTh"> Focused class attributes</th>
+            <th class="confluenceTh"> <pre> Part of component </pre></th>
+            <th class="confluenceTh"> <pre> Style attributes </pre></th>
+            <th class="confluenceTh"> <pre> Class attributes </pre></th>
+            <th class="confluenceTh"> <pre> Rollover style attributes </pre></th>
+            <th class="confluenceTh"> <pre> Rollover class attributes </pre></th>
+            <th class="confluenceTh"> <pre> Focused style attributes </pre></th>
+            <th class="confluenceTh"> <pre> Focused class attributes </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Entire <cite>SuggestionField</cite> component</td>

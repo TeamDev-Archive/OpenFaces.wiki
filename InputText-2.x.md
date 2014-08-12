@@ -21,9 +21,9 @@
                 prompt
                 text (is displayed when component's value is empty).</p></td>
         <td class="confluenceTd" valign="top" width="40%">
-            <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/inputtext.png?version=1&amp;modificationDate=1290511067417"
-                    style="border: 0px solid black"></span><br>
+            <p>
+                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/inputtext-main.png">
+                <br>
                 <a href="http://www.openfaces.org/demo/inputtext/" class="external-link" rel="nofollow">Online
                     Demo</a></p></td>
     </tr>
@@ -70,9 +70,7 @@
 </div>
 
 <p>And here is the result:<br>
-        <span class="image-wrap" style=""><img
-                src="/download/attachments/1703988/promptText.gif?version=1&amp;modificationDate=1290511711281"
-                style="border: 0px solid black"></span><br class="atl-forced-newline">
+        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/1-promptText.gif"><br class="atl-forced-newline">
     Once you focus this component, the prompt text disappears for you to enter the text. If you leave the text
     field
     without entering the text, the prompt will be displayed again.</p>
@@ -135,11 +133,11 @@
 
 <p>And here is the result:<br>
         <span class="image-wrap" style=""><img
-                src="/download/attachments/1703988/promptTextStyle.gif?version=1&amp;modificationDate=1290511711286"
+                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/2-promptTextStyle.gif"
                 style="border: 0px solid black"></span><br>
     When the user is typing the value, this style is changed to the following:<br>
         <span class="image-wrap" style=""><img
-                src="/download/attachments/1703988/inputTextStyle.gif?version=1&amp;modificationDate=1290511711277"
+                src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/input%20text/3-inputTextStyle.gif"
                 style="border: 0px solid black"></span><br class="atl-forced-newline">
     <br class="atl-forced-newline"></p>
 

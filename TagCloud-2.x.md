@@ -2,7 +2,9 @@
 
 <p>The <cite>TagCloud</cite> component is used to display cloud of tags in several layout types.</p>
 <td class="confluenceTd" valign="top" width="40%">
-<p><span class="error">Unable to render embedded object: File (tagCloud.png) not found.</span><br>
+<p>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/tagCloud.png"/>
+    <br>
     <a href="http://www.openfaces.org/demo/tagcloud/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 

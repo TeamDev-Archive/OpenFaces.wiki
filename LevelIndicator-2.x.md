@@ -17,8 +17,8 @@
     <p><cite>LevelIndicator</cite> is a component that shows a numeric value in graphic style, similar to
         the LED volume meter and resource meter used in Windows Task Manager.</p>
 
-    <p><span
-            class="error">Unable to render embedded object: File (level-indicator-default-horizontal.png) not found.</span><br>
+    <p><img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/1-main.png"/>
+        <br>
     </p>
 
 
@@ -87,7 +87,8 @@
                     corresponding to transition levels.</p>
             </td>
             <td class="confluenceTd" valign="top" width="10%">
-                <p><span class="error">Unable to render embedded object: File (level-indicator-default-vertical.png) not found.</span>
+                <p>
+                    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/2.png"/>
                 </p></td>
         </tr>
         </tbody>
@@ -108,8 +109,8 @@
     </div>
     <p>The above code example will produce the following results.</p>
 
-    <p><span
-            class="error">Unable to render embedded object: File (level-indicator-with-custom-colors.png) not found.</span>
+    <p>
+        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/3.png"/>
     </p>
 
     <h4><a name="LevelIndicator2.x-CustomizingStyles"></a>Customizing Styles</h4>
@@ -130,8 +131,8 @@
         </div>
     </div>
 
-    <p><span
-            class="error">Unable to render embedded object: File (level-indicator-with-custom-css.png) not found.</span>
+    <p>
+        <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/4.png"/>
     </p>
 
     <p>You can also customize the brightness of the "inactive" segments – the segments that are currently "turned off"
@@ -148,7 +149,9 @@
         <table class="confluenceTable">
             <tbody>
             <tr>
-                <th class="confluenceTh"> Method</th>
+                <th class="confluenceTh">
+                    <pre>    Method    </pre>
+                </th>
                 <th class="confluenceTh"> Description</th>
             </tr>
             <tr>

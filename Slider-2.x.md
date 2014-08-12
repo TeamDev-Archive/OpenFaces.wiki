@@ -288,27 +288,27 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Method</th>
+            <th class="confluenceTh"> <pre>    Method    </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd">getValue()</td>
+            <td class="confluenceTd"><tt>getValue()</tt></td>
             <td class="confluenceTd"> Returns the currently edited value or <i>null</i> if no number is currently
                 entered.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd">setValue(value)</td>
+            <td class="confluenceTd"><tt>setValue(value)</tt></td>
             <td class="confluenceTd"> Sets the current value for the Slider component.</td>
         </tr>
         <tr>
-            <td class="confluenceTd">increaseValue()</td>
+            <td class="confluenceTd"><tt>increaseValue()</tt></td>
             <td class="confluenceTd"> Increases the current <cite>Slider</cite>'s value by the current <b>minorTickSpacing</b>
                 value, which is identical to pressing the increase button.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd">decreaseValue()</td>
+            <td class="confluenceTd"><tt>decreaseValue()</tt></td>
             <td class="confluenceTd"> Increases the current <cite>Slider</cite>'s value by the current <b>minorTickSpacing</b>
                 value, which is identical to pressing the decrease button.
             </td>

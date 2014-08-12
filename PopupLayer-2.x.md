@@ -293,7 +293,7 @@
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt><pre>  showCentered()  </pre></tt></td>
+            <td class="confluenceTd"><pre> showCentered() </pre></td>
             <td class="confluenceTd"> Shows the <cite>PopupLayer</cite> component in the center of the browser window.
             </td>
         </tr>

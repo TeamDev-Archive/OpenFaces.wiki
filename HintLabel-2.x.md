@@ -17,7 +17,7 @@
 
 <br/>
     <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/hintLabel.png"/>
-        <br>
+    <br>
     <a href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online Demo</a>
 
 

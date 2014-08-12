@@ -1148,8 +1148,8 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Description</th>
-            <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
-            <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
+            <th class="confluenceTh"> <pre>   Style attributes     </pre></th>
+            <th class="confluenceTh"> <pre>   Class attributes     </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Sortable column header</td>
@@ -2240,10 +2240,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Part of TreeTable</th>
+            <th class="confluenceTh"> <pre>     Part of TreeTable      </pre></th>
             <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
             <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
-            <th class="confluenceTh"> Example legend</th>
+            <th class="confluenceTh"> <pre>    Example legend    </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Entire component</td>
@@ -2299,10 +2299,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Types of rows</th>
+            <th class="confluenceTh"> <pre>        Types of rows        </pre></th>
             <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
             <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
-            <th class="confluenceTh"> Example legend</th>
+            <th class="confluenceTh"> <pre>     Example legend      </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Table header row</td>

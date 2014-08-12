@@ -24,8 +24,7 @@
     component on the client side.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/popupLayer.png?version=1&amp;modificationDate=1290511121607"
-        style="border: 0px solid black"></span><br>
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/popupLayer.png"></span><br>
     <a href="http://www.openfaces.org/demo/popuplayer/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
 
@@ -254,7 +253,7 @@
     <b>onkeypress</b>, <b>onkeyup</b>.</p>
 
 <blockquote>
-    <img src="/images/icons/emoticons/warning.gif" width="16" height="16" align="absmiddle"
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"
          alt="" border="0">
     Note that the keyboard events such as <b>onkeydown</b>, <b>onkeypress</b>, and <b>onkeyup</b> are fired
     only if the <cite>PopupLayer</cite> component contains elements that provide these events, for example

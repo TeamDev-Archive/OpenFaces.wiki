@@ -403,8 +403,8 @@ href='/&lt;AppName&gt;/META-INF/resources/openfaces/<span class="code-keyword">d
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Parameter</th>
-            <th class="confluenceTh"><pre>                 Description                 </pre></th>
+            <th class="confluenceTh"><pre>                Parameter                </pre></th>
+            <th class="confluenceTh"><pre>               Description               </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>org.openfaces.ajax.sessionExpiration</b></td>

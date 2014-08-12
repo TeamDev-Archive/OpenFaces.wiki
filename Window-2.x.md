@@ -21,7 +21,7 @@
 
 <p><span class="image-wrap" style="">
     <img
-            src="/download/attachments/1703957/window.png?version=1&amp;modificationDate=1290511231951"
+            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/window.png"
             style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/window/" class="external-link" rel="nofollow">Online Demo</a></p>
 
@@ -355,7 +355,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Method</th>
+            <th class="confluenceTh"> <pre>     Method     </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>

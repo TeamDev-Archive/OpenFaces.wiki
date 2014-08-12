@@ -198,7 +198,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Attributes</th>
+            <th class="confluenceTh"> <pre>      Attributes       </pre></th>
             <th class="confluenceTh"> Descriptions</th>
         </tr>
         <tr>

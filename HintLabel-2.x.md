@@ -15,6 +15,7 @@
     displayed in a tool-tip.</p>
 <p>
 
+[[https://github.com/TeamDev-Ltd/OpenFaces/tree/3.0-master/wikiResources/hintLabel.png]]
 <br>
     <a href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online
         Demo</a></p>

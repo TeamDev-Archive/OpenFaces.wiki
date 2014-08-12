@@ -32,67 +32,60 @@
 
 
     <h4><a name="LevelIndicator2.x-BasicConfiguration"></a>Basic Configuration</h4>
-    <table class="sectionMacro" border="0" cellpadding="5" cellspacing="0" width="100%">
-        <tbody>
-        <tr>
-            <td class="confluenceTd" valign="top" width="90%">
-                <p>The <b>e</b> as a inplace literal value such as <i>"0.5"</i> or as a value binding expression
-                    pointing to a property of type double.</p>
 
-                <div class="code panel" style="border-width: 1px;">
-                    <div class="codeContent panelContent">
+    <p>The <b>e</b> as a inplace literal value such as <i>"0.5"</i> or as a value binding expression
+        pointing to a property of type double.</p>
+
+    <div class="code panel" style="border-width: 1px;">
+        <div class="codeContent panelContent">
 <pre class="code-java">&lt;o:levelIndicator value=<span class="code-quote">"0.55"</span> /&gt;
 </pre>
-                    </div>
-                </div>
+        </div>
+    </div>
 
 
-                <p>It's possible to flip the orientation of the <cite>LevelIndicator</cite> component using the <b>orientation</b>
-                    attribute, which can be specified as either <i>"horizontal"</i> (default), or <i>"vertical"</i>.</p>
+    <p>It's possible to flip the orientation of the <cite>LevelIndicator</cite> component using the <b>orientation</b>
+        attribute, which can be specified as either <i>"horizontal"</i> (default), or <i>"vertical"</i>.</p>
 
-                <div class="code panel" style="border-width: 1px;">
-                    <div class="codeContent panelContent">
+    <div class="code panel" style="border-width: 1px;">
+        <div class="codeContent panelContent">
 <pre class="code-java">&lt;o:levelIndicator value=<span class="code-quote">"0.55"</span> orientation=<span
         class="code-quote">"vertical"</span>/&gt;
 </pre>
-                    </div>
-                </div>
-                <p>The above code will produce the results that can be seen on the image at the right.</p>
+        </div>
+    </div>
+    <p>The above code will produce the results that can be seen on the image below.</p>
 
-                <p>It is possible to customize the direction that should be used to fill the <cite>LevelIndicator</cite>
-                    component with color segments.<br>
-                    It can be done by specifying the <b>fillDirection</b> attribute of the <u>
-                        &lt;o:levelIndicator&gt;</u> tag. This attribute can take the following values:</p>
-                <ul>
-                    <li><i>"fromStart"</i> – the filling of the <cite>LevelIndicator</cite> component will be done from
-                        the start, which corresponds to left-to-right direction for horizontal
-                        <cite>LevelIndicator</cite> and bottom-to-top direction for vertical <cite>LevelIndicator</cite>.
-                    </li>
-                    <li><i>"fromEnd"</i> (default) – the filling of the <cite>LevelIndicator</cite> component will be
-                        done from the end of the component, the opposite side to the component's label. This corresponds
-                        to right-to-left direction for horizontal <cite>LevelIndicator</cite> and top-to-bottom
-                        direction for vertical <cite>LevelIndicator</cite>.
-                    </li>
-                </ul>
+    <br/>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/2.png"/>
+    <br/>
+
+    <p>It is possible to customize the direction that should be used to fill the <cite>LevelIndicator</cite>
+        component with color segments.<br>
+        It can be done by specifying the <b>fillDirection</b> attribute of the <u>
+            &lt;o:levelIndicator&gt;</u> tag. This attribute can take the following values:</p>
+    <ul>
+        <li><i>"fromStart"</i> – the filling of the <cite>LevelIndicator</cite> component will be done from
+            the start, which corresponds to left-to-right direction for horizontal
+            <cite>LevelIndicator</cite> and bottom-to-top direction for vertical <cite>LevelIndicator</cite>.
+        </li>
+        <li><i>"fromEnd"</i> (default) – the filling of the <cite>LevelIndicator</cite> component will be
+            done from the end of the component, the opposite side to the component's label. This corresponds
+            to right-to-left direction for horizontal <cite>LevelIndicator</cite> and top-to-bottom
+            direction for vertical <cite>LevelIndicator</cite>.
+        </li>
+    </ul>
 
 
-                <h4><a name="LevelIndicator2.x-TransitionLevelsandColors"></a>Transition Levels and Colors</h4>
+    <h4><a name="LevelIndicator2.x-TransitionLevelsandColors"></a>Transition Levels and Colors</h4>
 
-                <p>By default <cite>LevelIndicator</cite> displays green segments for values lower than 70%, yellow
-                    segments for values between 70% and 90%, and red segments for values higher than 90%. These
-                    transition levels where the color is changed can be customized using the <b>transitionLevels</b>
-                    attribute, which can either be specified in-place as a comma-separated list of color transition
-                    levels, such as <i>"0.35, 0.6"</i>, which correspond to 35% and 60% as in the example below, or it
-                    can be specified as a value binding expression to any collection or array of double values
-                    corresponding to transition levels.</p>
-            </td>
-            <td class="confluenceTd" valign="top" width="10%">
-                <p>
-                    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/level-indicator/2.png"/>
-                </p></td>
-        </tr>
-        </tbody>
-    </table>
+    <p>By default <cite>LevelIndicator</cite> displays green segments for values lower than 70%, yellow
+        segments for values between 70% and 90%, and red segments for values higher than 90%. These
+        transition levels where the color is changed can be customized using the <b>transitionLevels</b>
+        attribute, which can either be specified in-place as a comma-separated list of color transition
+        levels, such as <i>"0.35, 0.6"</i>, which correspond to 35% and 60% as in the example below, or it
+        can be specified as a value binding expression to any collection or array of double values
+        corresponding to transition levels.</p>
 
     <p>The colors for indicator's segments for different level areas can be customized using the <b>colors</b>
         attribute, which can either be specified in-place as a comma-separated list of color names, or as a binding to a

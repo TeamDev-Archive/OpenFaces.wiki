@@ -270,7 +270,9 @@ href='/&lt;AppName&gt;/META-INF/resources/openfaces/<span class="code-keyword">d
 <p>where &lt;AppName&gt; is a Portlet context path.<br>
     Adding this CSS reference is portal server-specific. For more details, read related server documentation.</p>
 
-<blockquote>JBoss Portal 2.4.1 comes with bundled MyFaces 1.1.1. The OpenFaces library requires MyFaces 1.1.4 in
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    JBoss Portal 2.4.1 comes with bundled MyFaces 1.1.1. The OpenFaces library requires MyFaces 1.1.4 in
     order for Ajax to work properly in JBoss Portal. You can fix this by replacing the myfaces-iml.jar and
     myfaces-api.jar files in the &lt;PATH_TO_JBOSS_PORTAL_SERVER&gt;\server\default\deploy\jbossweb-tomcat55.sar\jsf-libs
     folder.
@@ -525,7 +527,9 @@ href='/&lt;AppName&gt;/META-INF/resources/openfaces/<span class="code-keyword">d
     Application Types -&gt; WebSphere enterprise applications -&gt; &lt;your application&gt; -&gt; JSP and JSF options)
     please change <b>JSF implementation</b> option to <i>"SunRI1.2"</i>.</p>
 
-<blockquote>IMPORTANT: Make sure to restart the WebSphere application server after you have changed this setting,
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif"/>
+    IMPORTANT: Make sure to restart the WebSphere application server after you have changed this setting,
     for the changes to take effect.
 </blockquote>
 

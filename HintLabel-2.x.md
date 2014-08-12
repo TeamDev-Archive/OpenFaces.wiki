@@ -13,9 +13,9 @@
 <p>The <cite>HintLabel</cite> component is used to display a single-line text that may not fit in the
     allotted space, but when the user places mouse pointer over the truncated text, the full text is
     displayed in a tool-tip.</p>
-<p><span class="image-wrap" style="">
-    <img src="/download/attachments/1703957/hintLabel.png?version=1&amp;modificationDate=1290511067424"
-         style="border: 0px solid black"></span><br>
+<p>
+![](https://github.com/TeamDev-Ltd/OpenFaces/tree/3.0-master/wikiResources/hintLabel.png)
+<br>
     <a href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online
         Demo</a></p>
 

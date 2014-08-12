@@ -1148,8 +1148,8 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Description</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
+            <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
+            <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Sortable column header</td>
@@ -1172,8 +1172,8 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Parts of a sorted column</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
+            <th class="confluenceTh"> <pre>    Style attributes     </pre></th>
+            <th class="confluenceTh"> <pre>    Class attributes     </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Entire column</td>
@@ -2012,25 +2012,17 @@
         </tr>
         <tr>
             <td class="confluenceTd"> Home</td>
-            <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-bodySectionStyle.gif"
-                    style="border: 0px solid black"></span></td>
+            <td class="confluenceTd"> Up-left arrow</td>
             <td class="confluenceTd"> Selects the first currently visible row.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> End</td>
-            <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/downright.gif?version=1&amp;modificationDate=1290511472573"
-                    style="border: 0px solid black"></span></td>
+            <td class="confluenceTd"> Down-right arrow</td>
             <td class="confluenceTd"> Selects the last currently visible row.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Shift+Up Arrow, Down Arrow, End, Home</td>
-            <td class="confluenceTd"> Shift+Up Arrow, Down Arrow, <span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/upleft.gif?version=1&amp;modificationDate=1290511484300"
-                    style="border: 0px solid black"></span>, <span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/downright.gif?version=1&amp;modificationDate=1290511472573"
-                    style="border: 0px solid black"></span></td>
+            <td class="confluenceTd"> Shift+Up Arrow, Down Arrow, Up-left arrow, Down-right arrow</td>
             <td class="confluenceTd"> Selects adjacent rows. Note that only contiguous row ranges can be selected with
                 the keyboard.
             </td>
@@ -2249,8 +2241,8 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Part of TreeTable</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
+            <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
+            <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
             <th class="confluenceTh"> Example legend</th>
         </tr>
         <tr>
@@ -2308,8 +2300,8 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Types of rows</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
+            <th class="confluenceTh"> <pre>   Style attributes    </pre></th>
+            <th class="confluenceTh"> <pre>   Class attributes    </pre></th>
             <th class="confluenceTh"> Example legend</th>
         </tr>
         <tr>
@@ -2416,7 +2408,7 @@
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1704028/treeTableStyles_XP.gif?version=1&amp;modificationDate=1290683902454"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/3-treeTableStyles_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="TreeTable2.x-ColumnStyles"></a>Column Styles</h5>
@@ -2494,7 +2486,7 @@
         <tbody>
         <tr>
             <th class="confluenceTh"> Type of separators</th>
-            <th class="confluenceTh"> Attribute</th>
+            <th class="confluenceTh"> <pre>      Attribute      </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Horizontal lines between body rows</td>
@@ -2571,7 +2563,7 @@
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1704028/treeTableSeparators_XP.gif?version=1&amp;modificationDate=1290683902493"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/4-treeTableSeparators_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="TreeTable2.x-ColumnGroupSeparators"></a>Column Group Separators</h5>
@@ -2687,7 +2679,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Part of column</th>
+            <th class="confluenceTh"> <pre>  Part of column  </pre></th>
             <th class="confluenceTh"> Attributes</th>
         </tr>
         <tr>
@@ -2740,7 +2732,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Method</th>
+            <th class="confluenceTh"> <pre>            Method            </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>

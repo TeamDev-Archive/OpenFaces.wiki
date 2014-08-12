@@ -362,7 +362,7 @@ backBorderStyle=<span class="code-quote">"2px solid blue"</span>
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Method</th>
+            <th class="confluenceTh"> <pre>     Method     </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>

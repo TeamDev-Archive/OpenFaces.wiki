@@ -169,7 +169,7 @@
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>getValue()</tt></td>
+            <td class="confluenceTd"><pre>getValue()</pre></td>
             <td class="confluenceTd"> Returns a text currently entered in the <cite>InputText</cite> component
                 on
                 which this function is invoked. This function should be used instead of the usual <tt>value</tt>
@@ -177,7 +177,7 @@
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>setValue(text)</tt></td>
+            <td class="confluenceTd"><pre>setValue(text)</pre></td>
             <td class="confluenceTd"> Sets a text for the <cite>InputText</cite> component. This function should
                 be
                 used instead of the usual <tt>value</tt> field assignment to get correct results in case when

@@ -18,7 +18,7 @@
     images, rollover and focused styles and so on.</p>
 
 <p><span class="image-wrap" style="">
-                <img src="/download/attachments/1703957/selectoneradio.png?version=1&amp;modificationDate=1290511121597"
+                <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/selectOneRadio/selectoneradio-main.png"
                      style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/selectoneradio/" class="external-link" rel="nofollow">Online
         Demo</a></p>

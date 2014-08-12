@@ -16,7 +16,7 @@
 <p>
 
 <br/>
-    [[https://github.com/TeamDev-Ltd/OpenFaces/tree/3.0-master/wikiResources/hintLabel.png]]
+    ![](https://github.com/TeamDev-Ltd/OpenFaces/tree/master/wikiResources/hintLabel.png)
         <br>
     <a href="http://www.openfaces.org/demo/hintlabel/" class="external-link" rel="nofollow">Online Demo</a>
 

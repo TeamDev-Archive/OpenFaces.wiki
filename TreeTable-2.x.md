@@ -2013,7 +2013,7 @@
         <tr>
             <td class="confluenceTd"> Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/upleft.gif?version=1&amp;modificationDate=1290511484300"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-bodySectionStyle.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Selects the first currently visible row.</td>
         </tr>
@@ -2270,7 +2270,7 @@
             <td class="confluenceTd"><b>headerSectionStyle</b></td>
             <td class="confluenceTd"><b>headerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/headerSectionStyle.gif?version=1&amp;modificationDate=1290511484290"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-headerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2278,7 +2278,7 @@
             <td class="confluenceTd"><b>bodySectionStyle</b></td>
             <td class="confluenceTd"><b>bodySectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/bodySectionStyle.gif?version=1&amp;modificationDate=1290511431848"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-bodySectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2286,7 +2286,7 @@
             <td class="confluenceTd"><b>footerSectionStyle</b></td>
             <td class="confluenceTd"><b>footerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/footerSectionStyle.gif?version=1&amp;modificationDate=1290511472569"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-1-footerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -2317,7 +2317,7 @@
             <td class="confluenceTd"><b>commonHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>commonHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/commonHeaderRowStyle.gif?version=1&amp;modificationDate=1290511431844"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-1-commonHeaderRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2325,7 +2325,7 @@
             <td class="confluenceTd"><b>headerRowStyle</b></td>
             <td class="confluenceTd"><b>headerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/headerRowStyle.gif?version=1&amp;modificationDate=1290511472562"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-2-headerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2333,7 +2333,7 @@
             <td class="confluenceTd"><b>subHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>subHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/filterRowStyle.gif?version=1&amp;modificationDate=1290511472577"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-3-filterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2359,7 +2359,7 @@
             <td class="confluenceTd"><b>footerRowStyle</b></td>
             <td class="confluenceTd"><b>footerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/footerRowStyle.gif?version=1&amp;modificationDate=1290511472581"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-7-footerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -2367,7 +2367,7 @@
             <td class="confluenceTd"><b>commonFooterRowStyle</b></td>
             <td class="confluenceTd"><b>commonFooterRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/commonFooterRowStyle.gif?version=1&amp;modificationDate=1290511431856"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/treeTable/table-2-row-8-commonFooterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>

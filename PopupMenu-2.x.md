@@ -19,7 +19,7 @@
     use keyboard or a mouse to select an item in a <cite>PopupMenu</cite>.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/popupmenu.png?version=1&amp;modificationDate=1290511121611"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/popupmenu.png"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/popupMenu/" class="external-link" rel="nofollow">Online
         Demo</a></p>

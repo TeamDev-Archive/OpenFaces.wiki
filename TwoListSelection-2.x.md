@@ -63,7 +63,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Attribute</th>
+            <th class="confluenceTh"> <pre>    Attribute    </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -326,7 +326,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Method</th>
+            <th class="confluenceTh"> <pre>    Method    </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>

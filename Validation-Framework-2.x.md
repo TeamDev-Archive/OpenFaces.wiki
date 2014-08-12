@@ -205,7 +205,9 @@
                 href="#ValidationFramework2.x-Formwide">form-wide</a> and <a
                 href="#ValidationFramework2.x-Percomponent">per-component</a> configuration.
 
-        <blockquote>Configuration settings are applied hierarchically. That is, the component-level validation
+        <blockquote>
+            <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+            Configuration settings are applied hierarchically. That is, the component-level validation
             configuration takes precedence over form-wide settings, while form-wide configuration prevails
             over application-wide settings.
         </blockquote>
@@ -226,7 +228,9 @@
                 href="#ValidationFramework2.x-ClientSideAPI">Client-Side API</a>. Individual components can be <a
                 href="#ValidationFramework2.x-ComponentAttributes">excluded</a> from automatic on-submit validation.
 
-        <blockquote>The logic of a client-side validator is equivalent to the corresponding server-side validator or
+        <blockquote>
+            <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+            The logic of a client-side validator is equivalent to the corresponding server-side validator or
             converter. That is, if validation is passed for a given component on the client side, the
             validation and conversion will pass on the server side for this component, too.
         </blockquote>
@@ -256,7 +260,9 @@
     settings for specific pages by using <a href="#ValidationFramework2.x-Formwide">form-wide</a> and <a
             href="#ValidationFramework2.x-Percomponent">per-component</a> settings.</p>
 
-<blockquote>It is possible to submit a form without validation (see the section <a
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    It is possible to submit a form without validation (see the section <a
         href="#ValidationFramework2.x-ClientSideAPI">Client-Side API</a>) and exclude a&nbsp;particular
     component from the validation lifecycle (see the section <a
             href="#ValidationFramework2.x-ComponentAttributes">Component Attributes</a>)
@@ -355,7 +361,9 @@
     </table>
 </div>
 
-<blockquote>In the current version, the <cite>ConvertDateTime</cite> component can validate dates on the client side
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    In the current version, the <cite>ConvertDateTime</cite> component can validate dates on the client side
     only in the English locale format.
 </blockquote>
 
@@ -428,7 +436,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Validator ID</th>
+            <th class="confluenceTh"> <pre>      Validator ID      </pre></th>
             <th class="confluenceTh"> Default messages</th>
         </tr>
         <tr>
@@ -514,7 +522,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Values</th>
+            <th class="confluenceTh"> <pre>   Values   </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -571,7 +579,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Values</th>
+            <th class="confluenceTh"> <pre>  Values  </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -619,7 +627,7 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Values</th>
+            <th class="confluenceTh"> <pre>   Values   </pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -720,11 +728,11 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Attribute name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
-            <th class="confluenceTh"><pre>                    Description                     </pre></th>
+            <th class="confluenceTh"> <pre>     Attribute name     </pre></th>
+            <th class="confluenceTh"> <pre>  Type  </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>        Default value        </pre></th>
+            <th class="confluenceTh"><pre>                  Description                   </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"><b>clientValidation</b></td>
@@ -854,10 +862,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Attribute name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Attribute name      </pre></th>
+            <th class="confluenceTh"> <pre>  Type  </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"><pre>        Description           </pre></th>
         </tr>
         <tr>
@@ -1321,10 +1329,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"><pre>                  Description                    </pre></th>
         </tr>
         <tr>
@@ -1385,7 +1393,9 @@
     serverFunction, are omitted, this validator will have no sense, but this situation is not checked by the framework
     because it will not cause any trouble.</p>
 
-<blockquote>The JavaScript code provided as the <em>clientFunction</em> parameter will be wrapped into
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    The JavaScript code provided as the <em>clientFunction</em> parameter will be wrapped into
     a JavaScript function and invoked during client-side validation. The server-side method referenced with
     the <em>serverFunction</em> parameter will be invoked during a standard JSF validation phase on the
     server side.
@@ -1449,10 +1459,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -1518,10 +1528,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -1576,10 +1586,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -1634,10 +1644,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
@@ -1675,7 +1685,9 @@
     </table>
 </div>
 
-<blockquote>The org.openfaces.Equal must be rendered after the component specified by the <b>for</b> attribute.&nbsp;
+<blockquote>
+    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
+    The org.openfaces.Equal must be rendered after the component specified by the <b>for</b> attribute.&nbsp;
 </blockquote>
 <div class="code panel" style="border-width: 1px;">
     <div class="codeContent panelContent">
@@ -1748,10 +1760,10 @@
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Name</th>
-            <th class="confluenceTh"> Type</th>
-            <th class="confluenceTh"> EL support</th>
-            <th class="confluenceTh"> Default value</th>
+            <th class="confluenceTh"> <pre>      Name     </pre></th>
+            <th class="confluenceTh"> <pre> Type </pre></th>
+            <th class="confluenceTh"> <pre>EL support</pre></th>
+            <th class="confluenceTh"> <pre>Default value</pre></th>
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>

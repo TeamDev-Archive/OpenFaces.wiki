@@ -23,7 +23,7 @@
     client-side switching or Ajax-based page switching.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="/download/attachments/1703957/layeredpane.jpg?version=1&amp;modificationDate=1290511094315"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/layeredpane.jpg"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/layeredpane/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -221,19 +221,19 @@
             <th class="confluenceTh"> Description</th>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>getPageCount()</tt></td>
+            <td class="confluenceTd"><pre>getPageCount()</pre></td>
             <td class="confluenceTd"> Returns the number of pages in the <cite>LayeredPane</cite> component on which
                 this method is invoked.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>getSelectedIndex()</tt></td>
+            <td class="confluenceTd"><pre>getSelectedIndex()</pre></td>
             <td class="confluenceTd"> Returns a zero-based index of a selected tab from the <cite>LayeredPane</cite>
                 component on which this method is invoked.
             </td>
         </tr>
         <tr>
-            <td class="confluenceTd"><tt>setSelectedIndex(index)</tt></td>
+            <td class="confluenceTd"><pre>setSelectedIndex(index)</pre></td>
             <td class="confluenceTd"> Sets the index of a selected tab for the <cite>LayeredPane</cite> component on
                 which this method is invoked. The <b>index</b> parameter is a zero-based index of a tab to be
                 selected.

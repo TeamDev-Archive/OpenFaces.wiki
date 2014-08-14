@@ -3388,16 +3388,16 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Parts of DataTable</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
-            <th class="confluenceTh"> Example legend</th>
+            <th class="confluenceTh"><pre> Parts of DataTable </pre></th>
+            <th class="confluenceTh"><pre> Style attributes </pre></th>
+            <th class="confluenceTh"><pre> Class attributes </pre></th>
+            <th class="confluenceTh"><pre>    Example legend    </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd">Entire table</td>
             <td class="confluenceTd"><b>style</b></td>
             <td class="confluenceTd"><b>styleClass</b></td>
-            <td class="confluenceTd"><pre>                         </pre></td>
+            <td class="confluenceTd"></td>
         </tr>
         <tr>
             <td class="confluenceTd"> Table header</td>

@@ -12,7 +12,7 @@ Welcome to the OpenFaces wiki!<br>
                 layout, or can be made draggable and/or collapsible to make a dynamic layout.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/borderlayout.png?version=1&amp;modificationDate=1290510867698"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/borderlayout.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/BorderLayoutPanel+2.x" title="BorderLayoutPanel 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/borderlayoutpanel/" class="external-link" rel="nofollow">Online

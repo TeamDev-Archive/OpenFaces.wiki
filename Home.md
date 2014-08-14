@@ -2,8 +2,9 @@
 
 <h5>What is OpenFaces?</h5>
 OpenFaces is an open-source library of AJAX-powered JSF components, an Ajax framework and a client-side validation framework. OpenFaces is based on the set of JSF components formerly known as QuipuKit. It contains fully revised codebase of QuipuKit and introduces many new components and features.
-OpenFaces is distributed under a dual license model. It means that you can choose between using the library under GNU Lesser General Public License (LGPL) or purchasing a commercial license.<br/>
-<a href="http://openfaces.org/">Official site</a>
+OpenFaces is distributed under a dual license model. It means that you can choose between using the library under GNU Lesser General Public License (LGPL) or purchasing a commercial license.<br/><br/>
+<a href="http://openfaces.org/">Official site</a><br/>
+<a href="http://openfaces.org/demo/overview/homepage.jsf">Online demo</a><br/>
 
 
 <hr>

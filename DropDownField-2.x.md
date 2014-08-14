@@ -27,11 +27,11 @@
     suggestions based on user input and the ability to auto-complete user input in the input field. The
     drop-down list can be displayed in multiple columns and contain other JSF components.</p>
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDown_closed.gif"
         style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/dropdown/" class="external-link" rel="nofollow">Online Demo</a>
 </p>
@@ -137,6 +137,7 @@
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
     You can specify only non-null item value objects in any approach you use to specify drop-down list items.
 </blockquote>
 
@@ -695,6 +696,7 @@
 </div>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
     All style attributes for a multi-column drop-down list should be specified as the CSS "border" property but without
     the prefix "border:".
 </blockquote>

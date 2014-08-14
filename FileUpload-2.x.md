@@ -546,7 +546,7 @@
 <pre class="code-java">&lt;o:multipleFileUpload id=<span class="code-quote">"multipleFileUpload"</span>
                           inProgressStatusText=<span class="code-quote">"{uploaded}/{size} KB[KB]"</span>
                           uploadedStatusText=<span class="code-quote">"{size} KB[KB]"</span>
-                          fileSizeLimitErrorText=<span class="code-quote">"{size}[KB] KB is too big"</span>
+                          fileSizeLimitErrorText=<span class="code-quote">"{size}[KB] is too big"</span>
            /&gt;
 </pre>
 </blockquote>

@@ -58,13 +58,13 @@ Welcome to the OpenFaces wiki!<br>
             </p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/pieChart.gif?version=1&amp;modificationDate=1290511094293"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Chart%202.x/pieChart.gif"
                     style="border: 0px solid black"></span><br>
                 <span class="image-wrap" style=""><img
-                        src="/download/attachments/1703957/barChart.gif?version=1&amp;modificationDate=1290510867692"
+                        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Chart%202.x/barChart.gif"
                         style="border: 0px solid black"></span><br>
                 <span class="image-wrap" style=""><img
-                        src="/download/attachments/1703957/lineChart.gif?version=1&amp;modificationDate=1290511094302"
+                        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Chart%202.x/lineChart.gif"
                         style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Chart+2.x" title="Chart 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/chart/" class="external-link" rel="nofollow">Online Demo</a>

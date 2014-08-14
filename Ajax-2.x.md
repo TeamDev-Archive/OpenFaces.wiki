@@ -110,6 +110,7 @@
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
     Note that it is not possible to change the <b>rendered</b> attribute of the
     reloaded component(s) since that change cannot not be applied during the Ajax request. This limitation
     is applicable only to the components specified for reloading directly and not to their child components.

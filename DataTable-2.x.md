@@ -690,6 +690,7 @@
 </div>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
     The table's <b>width</b> attribute must be specified when using the column resizing feature.
 </blockquote>
 
@@ -1158,6 +1159,7 @@
     below or above the <b><cite>DataTable</cite></b> component.</p>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
             Make sure to specify the <b>id</b> attribute for the the <u>&lt;o:dataTablePaginator&gt;</u> tag when
                 placing it inside of <b>"above"</b> or <b>"below"</b> facets. See the <a
                         href="#DataTable2.x-Specifyingthecontentofthe%22above%22and%22below%22facets">Specifying the
@@ -1736,6 +1738,7 @@
     other CSS declarations in your web design depend on a certain class name to be applied strictly to the row tags.</p>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
             Note that, in general, it is not recommended to create a design that depends on the way that component's
                 HTML is rendered. As a solution, the dedicated component's xxxStyle/xxxClass attributes should be used
                 for styling different parts of components instead.
@@ -1893,6 +1896,7 @@
 <p>Note that using <b>cellSelectable</b> and <b>selectableCells</b> attributes together is not allowed.</p>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 Note that using cell selection feature with row grouping feature is not allowed.
 </blockquote>
 
@@ -2365,6 +2369,7 @@ Note that using cell selection feature with row grouping feature is not allowed.
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 The row grouping feature is currently not compatible with the pagination feature.
 </blockquote>
 
@@ -2530,6 +2535,7 @@ The row grouping feature is currently not compatible with the pagination feature
     displayed records.</p>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 If the table has the pagination feature turned on, the summary values are calculated over the records on
                 the currently visible page, but not over the whole data set.
 </blockquote>
@@ -3088,6 +3094,7 @@ If the table has the pagination feature turned on, the summary values are calcul
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 The DataTable export functionality cannot be used on a grouped DataTable (the one whose Row Grouping
                 feature is currently in use).
 </blockquote>
@@ -3322,6 +3329,7 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
 </div>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutually exclusive.
 </blockquote>
 
@@ -3508,6 +3516,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 NOTE that although row style attribute declarations, and other <b><cite>DataTable</cite></b> styling
                 attributes, specify the way that appropriate parts of <b><cite>DataTable</cite></b> component will look
                 from the user's standpoint, the developers shouldn't rely on how the appropriate CSS classes are applied
@@ -3653,6 +3662,7 @@ NOTE that although row style attribute declarations, and other <b><cite>DataTabl
 <p><br class="atl-forced-newline"></p>
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 You should specify all separator-related style attributes in the same way as the CSS border property but
                 without the prefix "border:".
 </blockquote>
@@ -3684,6 +3694,7 @@ You should specify all separator-related style attributes in the same way as the
 
         
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 If the <b><cite>DataTable</cite></b> component displays any gridlines or separators, the <b>border</b>,
                 <b>rules,</b> and <b>cellSpacing</b> attributes of the <u>&lt;o:dataTable&gt;</u> take no effect.
 </blockquote>

@@ -88,7 +88,7 @@ Welcome to the OpenFaces wiki!<br>
                 serve as external filter in addition to column filtering options.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/compositefilter.png?version=1&amp;modificationDate=1290510895660"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/compositefilter.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter+2.x" title="CompositeFilter 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/compositefilter/" class="external-link" rel="nofollow">Online
@@ -112,7 +112,7 @@ Welcome to the OpenFaces wiki!<br>
             </p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/confirmation.png?version=1&amp;modificationDate=1290510895664"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Confirmation%202.x/confirmation.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Confirmation+2.x" title="Confirmation 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/confirmation/" class="external-link" rel="nofollow">Online
@@ -135,7 +135,7 @@ Welcome to the OpenFaces wiki!<br>
             use any HTML markup and/or JSF components for specifying the content displayed in the button.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/commandbutton.png?version=1&amp;modificationDate=1290510867680"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/commandbutton.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton+2.x" title="CommandButton 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/commandbutton/" class="external-link" rel="nofollow">Online
@@ -158,7 +158,7 @@ Welcome to the OpenFaces wiki!<br>
             markup and/or JSF components for specifying the content displayed in the button.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/commandlink.png?version=1&amp;modificationDate=1290510895656"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/commandlink.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandLink+2.x" title="CommandLink 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/commandlink/" class="external-link" rel="nofollow">Online
@@ -182,7 +182,7 @@ Welcome to the OpenFaces wiki!<br>
                 component provides special support for handling large datasets with minimal overhead.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/datatable.png?version=1&amp;modificationDate=1290510895652"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/datatable.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable+2.x" title="DataTable 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/datatable/" class="external-link" rel="nofollow">Online
@@ -205,11 +205,11 @@ Welcome to the OpenFaces wiki!<br>
                 the <cite>DateChooser</cite> component can be customized.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/dateChooser_closed.gif?version=1&amp;modificationDate=1290511043235"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser_closed.gif"
                     style="border: 0px solid black"></span></p>
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/dateChooser.gif?version=1&amp;modificationDate=1290511042965"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DateChooser+2.x" title="DateChooser 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/datechooser/" class="external-link" rel="nofollow">Online
@@ -235,7 +235,7 @@ Welcome to the OpenFaces wiki!<br>
         <td class="confluenceTd" valign="top" width="40%">
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/daytable.png?version=1&amp;modificationDate=1290511043240"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DayTable%202.x/daytable.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DayTable+2.x" title="DayTable 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/daytable/" class="external-link" rel="nofollow">Online
@@ -258,11 +258,11 @@ Welcome to the OpenFaces wiki!<br>
                 can be displayed in multiple columns and contain other JSF components.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/dropDown_closed.gif?version=1&amp;modificationDate=1290510977046"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDown_closed.gif"
                     style="border: 0px solid black"></span></p>
 
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/dropDownField.gif?version=1&amp;modificationDate=1290510952973"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/dropdown/" class="external-link" rel="nofollow">Online
@@ -285,7 +285,7 @@ Welcome to the OpenFaces wiki!<br>
                 specifying it as an implementation of the <tt>java.awt.image.RenderedImage</tt> interface.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/dynamicImage.jpg?version=1&amp;modificationDate=1290511067428"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/dynamicImage.jpg"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DynamicImage+2.x" title="DynamicImage 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/dynamicimage/" class="external-link" rel="nofollow">Online
@@ -308,7 +308,7 @@ Welcome to the OpenFaces wiki!<br>
                 content loading (using Ajax).</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/foldingPanel.png?version=1&amp;modificationDate=1290511067432"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/foldingPanel.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/FoldingPanel+2.x" title="FoldingPanel 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/foldingpanel/" class="external-link" rel="nofollow">Online
@@ -332,7 +332,7 @@ Welcome to the OpenFaces wiki!<br>
                 vertical <tt>TabSet</tt> components, etc.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/graphicText.png?version=1&amp;modificationDate=1290511067436"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/GraphicText%202.x/graphicText.png"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/GraphicText+2.x" title="GraphicText 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/graphictext/" class="external-link" rel="nofollow">Online
@@ -428,7 +428,7 @@ Welcome to the OpenFaces wiki!<br>
                     src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/layeredpane.jpg"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LayeredPane+2.x" title="LayeredPane 2.x">Documentation</a> | <a
-                        href="http://www.openfaces.org/demo/layeredPane/" class="external-link" rel="nofollow">Online
+                        href="http://www.openfaces.org/demo/layeredpane/" class="external-link" rel="nofollow">Online
                     Demo</a></p></td>
     </tr>
     </tbody>

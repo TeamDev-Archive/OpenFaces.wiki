@@ -3439,10 +3439,10 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"> Types of rows</th>
-            <th class="confluenceTh"> Style attributes</th>
-            <th class="confluenceTh"> Class attributes</th>
-            <th class="confluenceTh"> Example legend</th>
+            <th class="confluenceTh"><pre> Types of rows </pre></th>
+            <th class="confluenceTh"><pre> Style attributes </pre></th>
+            <th class="confluenceTh"><pre> Class attributes </pre></th>
+            <th class="confluenceTh"><pre> Example legend </pre></th>
         </tr>
         <tr>
             <td class="confluenceTd"> Table header row</td>

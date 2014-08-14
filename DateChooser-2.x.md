@@ -21,11 +21,11 @@
                 of the <b><cite>DateChooser</cite></b> component can be customized.</p>
 
 <p><span class="image-wrap" style=""><img
-                    src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser_closed.gif"
                     style="border: 0px solid black"></span></p>
 
 <p><span class="image-wrap" style=""><img
-                    src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DateChooser%202.x/dateChooser.gif"
                     style="border: 0px solid black"></span><br>
 <a href="http://www.openfaces.org/demo/datechooser/" class="external-link" rel="nofollow">Online
                     Demo</a></p>

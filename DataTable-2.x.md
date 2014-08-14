@@ -1095,7 +1095,7 @@
         <tr>
             <td class="confluenceTd"> Ctrl+Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
                     style="border: 0px solid black"></span>+ <span class="image-wrap" style=""><img
                     src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
                     style="border: 0px solid black"></span></td>

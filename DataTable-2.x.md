@@ -133,7 +133,7 @@
                 the <b><cite>DataTable</cite></b> component provides special support for handling large datasets with
                 minimal overhead.</p>
 <p><span class="image-wrap" style=""><img
-                    src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/datatable.png"
                     style="border: 0px solid black"></span><br>
                 <a href="http://www.openfaces.org/demo/datatable/" class="external-link" rel="nofollow">Online Demo</a>
             </p>
@@ -830,7 +830,7 @@
 <p>In the following figure, you can see all the facets defined in the previous example:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableFacets.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="DataTable2.x-DisplayingaMessageforEmptyData"></a>Displaying a Message for Empty Data</h4>
@@ -1095,32 +1095,32 @@
         <tr>
             <td class="confluenceTd"> Ctrl+Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/command.gif?version=1&amp;modificationDate=1290511431852"
+                    src="/https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
                     style="border: 0px solid black"></span>+ <span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/upleft.gif?version=1&amp;modificationDate=1290511484300"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the first page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Ctrl+End</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/command.gif?version=1&amp;modificationDate=1290511431852"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/command.gif"
                     style="border: 0px solid black"></span>+ <span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/downright.gif?version=1&amp;modificationDate=1290511472573"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the last page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Up</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/up.gif?version=1&amp;modificationDate=1290511484296"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the next page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Down</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/down.gif?version=1&amp;modificationDate=1290511453860"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the previous page.</td>
         </tr>
@@ -1263,7 +1263,7 @@
 <p>And here's the result of the <b><cite>DataTablePaginator</cite></b> configuration from the previous example:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTablePager.gif"
         style="border: 0px solid black"></span></p>
 
 <h4><a name="DataTable2.x-Filtering"></a>Filtering</h4>
@@ -3134,14 +3134,14 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
         <tr>
             <td class="confluenceTd"> Home</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/upleft.gif?version=1&amp;modificationDate=1290511484300"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/upleft.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Select the first currently visible row.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> End</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/downright.gif?version=1&amp;modificationDate=1290511472573"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/downright.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Select the last currently visible row.</td>
         </tr>
@@ -3175,14 +3175,14 @@ The DataTable export functionality cannot be used on a grouped DataTable (the on
         <tr>
             <td class="confluenceTd"> Page Up</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/up.gif?version=1&amp;modificationDate=1290511484296"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/up.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the next page.</td>
         </tr>
         <tr>
             <td class="confluenceTd"> Page Down</td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/down.gif?version=1&amp;modificationDate=1290511453860"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/down.gif"
                     style="border: 0px solid black"></span></td>
             <td class="confluenceTd"> Go to the previous page.</td>
         </tr>
@@ -3404,7 +3404,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>headerSectionStyle</b></td>
             <td class="confluenceTd"><b>headerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/headerSectionStyle.gif?version=1&amp;modificationDate=1290511484290"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3412,7 +3412,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>bodySectionStyle</b></td>
             <td class="confluenceTd"><b>bodySectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/bodySectionStyle.gif?version=1&amp;modificationDate=1290511431848"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/bodySectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3420,7 +3420,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>footerSectionStyle</b></td>
             <td class="confluenceTd"><b>footerSectionClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/footerSectionStyle.gif?version=1&amp;modificationDate=1290511472569"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerSectionStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -3448,7 +3448,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>commonHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>commonHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/commonHeaderRowStyle.gif?version=1&amp;modificationDate=1290511431844"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonHeaderRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3456,7 +3456,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>headerRowStyle</b></td>
             <td class="confluenceTd"><b>headerRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/headerRowStyle.gif?version=1&amp;modificationDate=1290511472562"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/headerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3464,7 +3464,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>subHeaderRowStyle</b></td>
             <td class="confluenceTd"><b>subHeaderRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/filterRowStyle.gif?version=1&amp;modificationDate=1290511472577"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/filterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3490,7 +3490,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>footerRowStyle</b></td>
             <td class="confluenceTd"><b>footerRowClassv</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/footerRowStyle.gif?version=1&amp;modificationDate=1290511472581"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/footerRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         <tr>
@@ -3498,7 +3498,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd"><b>commonFooterRowStyle</b></td>
             <td class="confluenceTd"><b>commonFooterRowClass</b></td>
             <td class="confluenceTd"><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703963/commonFooterRowStyle.gif?version=1&amp;modificationDate=1290511431856"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/commonFooterRowStyle.gif"
                     style="border: 0px solid black"></span></td>
         </tr>
         </tbody>
@@ -3545,7 +3545,7 @@ NOTE that although row style attribute declarations, and other <b><cite>DataTabl
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableStyles_XP.gif"
         style="border: 0px solid black"></span></p>
 
 <h5><a name="DataTable2.x-ColumnStyles"></a>Column Styles</h5>
@@ -3678,7 +3678,7 @@ You should specify all separator-related style attributes in the same way as the
 </div>
 <p>And here is the result:<br>
     <span class="image-wrap" style=""><img
-            src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+            src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DataTable%202.x/dataTableSeparators_XP.gif"
             style="border: 0px solid black"></span></p>
 
         

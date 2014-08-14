@@ -910,7 +910,7 @@ Welcome to the OpenFaces wiki!<br>
                 standard set of JSF validators with more server-side validators and messages.</p></td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/Validators.gif?version=1&amp;modificationDate=1290511215191"
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Validators.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation+Framework+2.x" title="Validation Framework 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/validators/" class="external-link" rel="nofollow">Online

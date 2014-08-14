@@ -36,8 +36,7 @@ Welcome to the OpenFaces wiki!<br>
         </td>
         <td class="confluenceTd" valign="top" width="40%">
             <p><span class="image-wrap" style=""><img
-                    src="/download/attachments/1703957/calendar.gif?version=1&amp;modificationDate=1290510867687"
-                    style="border: 0px solid black"></span><br>
+                    src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/calendar.gif"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Calendar+2.x" title="Calendar 2.x">Documentation</a> | <a
                         href="http://www.openfaces.org/demo/calendar/" class="external-link" rel="nofollow">Online
                     Demo</a></p></td>

@@ -3397,7 +3397,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <td class="confluenceTd">Entire table<pre></pre></td>
             <td class="confluenceTd"><b>style</b><pre></pre></td>
             <td class="confluenceTd"><b>styleClass</b><pre></pre></td>
-            <td class="confluenceTd">&nbsp;<pre>           </pre></td>
+            <td class="confluenceTd"></td>
         </tr>
         <tr>
             <td class="confluenceTd"> Table header</td>

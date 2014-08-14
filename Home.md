@@ -269,7 +269,7 @@ OpenFaces is distributed under a dual license model. It means that you can choos
                     src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
                     style="border: 0px solid black"></span><br>
                 <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField+2.x" title="DropDownField 2.x">Documentation</a> | <a
-                        href="http://www.openfaces.org/demo/dropdown/" class="external-link" rel="nofollow">Online
+                        href="http://www.openfaces.org/demo/dropdownfield/" class="external-link" rel="nofollow">Online
                     Demo</a></p></td>
     </tr>
     </tbody>

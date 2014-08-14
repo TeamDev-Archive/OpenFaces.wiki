@@ -3439,7 +3439,7 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
     <table class="confluenceTable">
         <tbody>
         <tr>
-            <th class="confluenceTh"><pre> Types of rows </pre></th>
+            <th class="confluenceTh"><pre>Types of rows</pre></th>
             <th class="confluenceTh"><pre> Style attributes </pre></th>
             <th class="confluenceTh"><pre> Class attributes </pre></th>
             <th class="confluenceTh"><pre> Example legend </pre></th>

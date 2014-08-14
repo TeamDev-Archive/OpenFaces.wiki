@@ -20,7 +20,7 @@
     and/or click on caption.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/foldingPanel.png"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/foldingpanel/" class="external-link" rel="nofollow">Online
         Demo</a></p>

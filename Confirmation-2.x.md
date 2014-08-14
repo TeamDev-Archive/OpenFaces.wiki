@@ -29,7 +29,7 @@
     a flexible invocation mechanism.</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Confirmation%202.x/confirmation.png"
         style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/confirmation/" class="external-link" rel="nofollow">Online
         Demo</a></p>
@@ -328,6 +328,7 @@
 
 
 <blockquote>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
     The text set by the <b>message</b> and <b>details</b> attributes is not escaped and can contain HTML
     tags. Any user-entered text should be escaped prior to being used in these attributes.
 </blockquote>
@@ -581,7 +582,7 @@ buttonAreaStyle=<span class="code-quote">"border:2px solid green;"</span>
 <p>And here is the result:</p>
 
 <p><span class="image-wrap" style=""><img
-        src="http://files.softicons.com/download/business-icons/flatastic-icons-part-4-by-custom-icon-design/png/256x256/Package-delete.png"
+        src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/Confirmation%202.x/Confirmation_areas.gif"
         style="border: 0px solid black"></span></p>
 
 <p>By using the <b>modalLayerStyle</b> and <b>modalLayerClass</b> attributes, you can also apply a style to the visible

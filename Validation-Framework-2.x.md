@@ -75,6 +75,8 @@
     </ul>
 </div>
 <p>TOCEND</p>
+<p><br>
+    <a href="http://openfaces.org/demo/validators/" class="external-link" rel="nofollow">Online Demo</a></p>
 
 <h4><a name="ValidationFramework2.x-Introduction"></a>Introduction</h4>
 

@@ -21,7 +21,7 @@
 <p><span class="image-wrap" style=""><img
         src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/popupmenu.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.http://openfaces.org/demo/popupmenu/" class="external-link" rel="nofollow">Online Demo</a></p>
+    <a href="http://openfaces.org/demo/popupmenu/" class="external-link" rel="nofollow">Online Demo</a></p>
 
 <h4><a name="PopupMenu2.x-KeyFeatures"></a>Key Features</h4>
 

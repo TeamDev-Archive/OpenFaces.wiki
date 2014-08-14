@@ -544,9 +544,9 @@
     Here is FileUpload component which shows size and current uploaded size(only when upload in progress) of
     file in KB:
 <pre class="code-java">&lt;o:multipleFileUpload id=<span class="code-quote">"multipleFileUpload"</span>
-                          inProgressStatusText=<span class="code-quote">"{uploaded} / {size} KB[KB]"</span>
+                          inProgressStatusText=<span class="code-quote">"{uploaded}/{size} KB[KB]"</span>
                           uploadedStatusText=<span class="code-quote">"{size} KB[KB]"</span>
-                          fileSizeLimitErrorText=<span class="code-quote">"{size} [KB] KB is too big"</span>
+                          fileSizeLimitErrorText=<span class="code-quote">"{size}[KB] KB is too big"</span>
            /&gt;
 </pre>
 </blockquote>

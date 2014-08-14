@@ -3394,10 +3394,10 @@ Please note that the <b>columnIds</b> and <b>condition</b> attributes are mutual
             <th class="confluenceTh"> Example legend</th>
         </tr>
         <tr>
-            <td class="confluenceTd">Entire table&nbsp;<pre></pre></td>
-            <td class="confluenceTd"><b>style</b>&nbsp;<pre></pre></td>
-            <td class="confluenceTd"><b>styleClass</b>&nbsp;<pre></pre></td>
-            <td class="confluenceTd"></td>
+            <td class="confluenceTd">Entire table</td>
+            <td class="confluenceTd"><b>style</b></td>
+            <td class="confluenceTd"><b>styleClass</b></td>
+            <td class="confluenceTd"><pre>                         </pre></td>
         </tr>
         <tr>
             <td class="confluenceTd"> Table header</td>

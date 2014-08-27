@@ -289,8 +289,7 @@
     tag. Also, the <u>&lt;o:column&gt;</u> tag has the <b>width</b>, <b>align</b> and <b>valign</b> attributes that are
     rendered onto the <u>&lt;col&gt;</u> tag of the respective column. In addition, it is possible to group several
     columns using the <u>&lt;o:columnGroup&gt;</u> tag and add additional group headers. For more details about the <u>
-        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="/display/OF/DataTable+2.x"
-                                                                               title="DataTable 2.x">DataTable 2.x</a>
+        &lt;o:column&gt;</u> and <u>&lt;o:columnGroup&gt;</u> tags, see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x">DataTable 2.x</a>
     component documentation.</p>
 
 <p>Here's an example of specifying a multi-column drop-down list in the <b><cite>DropDownField</cite></b> component:</p>

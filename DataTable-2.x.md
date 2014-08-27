@@ -1693,8 +1693,7 @@
         executed during the Ajax request. By default, no components outside of the table are submitted and thus only
         table parameters themselves are available on the server during the Ajax request, though you can include
         additional components into the list of submitted components using the <b>execute</b> attribute. See the details
-        on using the <b>render</b> and <b>execute</b> attributes in the <a href="/display/OF/CommandButton+2.x"
-                                                                           title="CommandButton 2.x">CommandButton</a>
+        on using the <b>render</b> and <b>execute</b> attributes in the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
         documentation.
     </li>
 </ul>

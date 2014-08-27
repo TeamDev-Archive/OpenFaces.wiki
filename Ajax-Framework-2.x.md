@@ -53,7 +53,7 @@
 <blockquote>
 <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
 Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Use <u>&lt;o:loadBundle&gt;</u>
-tag instead. See the <a href="/display/OF/LoadBundle+2.x" title="LoadBundle 2.x">LoadBundle</a> documentation.
+tag instead. See the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
 </blockquote>
 
 <h4><a name="AjaxFramework2.x-The%7B%7BAjaxRequest%7D%7DClass"></a>The <tt>AjaxRequest</tt> Class</h4>

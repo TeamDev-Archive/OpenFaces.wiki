@@ -119,9 +119,7 @@
 
 <p>The <u>&lt;o:singleFileUpload&gt;</u> tag adds the <b><cite>SingleFileUpload</cite></b> component itself. The <b>completionListener</b>
     attribute specifies the binding expression for an event listener method which will be invoked when upload completes.
-    This method receives a parameter of type <tt><a
-            href="http://fakedomain.com/../apiReference/org/openfaces/event/UploadCompletionEvent.html"
-            class="external-link" rel="nofollow">UploadCompletionEvent</a></tt>, and it contains the full information
+    This method receives a parameter of type <tt>UploadCompletionEvent</tt>, and it contains the full information
     about each uploaded file (upload status, file name, and file content), see the <a
             href="#FileUpload2.x-HandlingtheUploadCompletionEvent">Handling the Upload Completion Event</a> section
     below.</p>

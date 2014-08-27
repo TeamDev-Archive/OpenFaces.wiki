@@ -351,7 +351,7 @@
 <p>Ajax is a technique providing the ability to exchange data with the server without reloading a Web page. As a result,
     Web applications provide smoother user interaction, better responsiveness and take less network traffic. </p>
 
-<p>Please refer to the <a href="/display/OF/Ajax+Framework+2.x" title="Ajax Framework 2.x">Ajax Framework</a> page to
+<p>Please refer to the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-Framework-2.x">Ajax Framework</a> page to
     learn about the Ajax capabilities provided with the OpenFaces library, and the way of utilizing various Ajax-related
     features such as reloading components, handling session expiration, customizing the Ajax progress message and
     defining Ajax-related events.</p>

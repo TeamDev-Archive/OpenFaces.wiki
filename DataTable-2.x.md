@@ -1305,8 +1305,7 @@
     </li>
     <li><u>&lt;o:compositeFilter&gt;</u> – displays a filter builder component where the user can compose a set of
         criteria based on table's columns. See the <a href="#DataTable2.x-UsingCompositeFilter">Using Composite
-            Filter</a> section below and the <b><cite><a href="/display/OF/CompositeFilter+2.x"
-                                                         title="CompositeFilter 2.x">CompositeFilter</a></cite></b>
+            Filter</a> section below and the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
         component documentation.
     </li>
 </ul>

@@ -283,9 +283,9 @@
     section, you should use a request-scope variable referring to the current item data in order for child components to
     display different data for each respective item.&nbsp;</p>
 
-<p>You can specify the <a href="/display/OF/DataTable+2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
-    <a href="/display/OF/DataTable+2.x#DataTable2.x-ColumnStyles">styles</a> and <a
-            href="/display/OF/DataTable+2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
+<p>You can specify the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnFacets">"header" and "footer" facets </a>,
+    <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-ColumnStyles">styles</a> and <a
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DataTable-2.x#DataTable2.x-SpecifyingUserEvents">client-side events</a> for the <u>&lt;o:column&gt;</u>
     tag. Also, the <u>&lt;o:column&gt;</u> tag has the <b>width</b>, <b>align</b> and <b>valign</b> attributes that are
     rendered onto the <u>&lt;col&gt;</u> tag of the respective column. In addition, it is possible to group several
     columns using the <u>&lt;o:columnGroup&gt;</u> tag and add additional group headers. For more details about the <u>

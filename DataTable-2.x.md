@@ -383,7 +383,7 @@
 
 <h6><a name="DataTable2.x-SpecifyingHeaderandFooter"></a>Specifying Header and Footer</h6>
 
-<p>Some components bound to a DataTable such as a <a href="/display/OF/CompositeFilter+2.x" title="CompositeFilter 2.x">CompositeFilter</a>
+<p>Some components bound to a DataTable such as a <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a>
     component or column visibility popup menu require displaying column names. In cases when the <b>"header"</b> facet
     contains a <tt>UIInput</tt> component such as <u>&lt;h:outputText&gt;</u> the column name can be extracted from the
     facet's content automatically (the value of the first <tt>UIInput</tt> is taken), though it is not always possible,

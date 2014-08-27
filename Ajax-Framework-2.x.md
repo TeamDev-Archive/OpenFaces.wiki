@@ -332,7 +332,7 @@ tag instead. See the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Load
 <ul class="alternate" type="square">
     <li>Dynamic variables (such as xhtml template parameters or iterator/DataTable variable) cannot be used when
         declaring the action attribute, which is invoked with Ajax. You can work around this by using invoking the
-        appropriate Ajax request with the <a href="/display/OF/Ajax+2.x#Ajax2.x-PureJavaScriptAPI">JavaScript Ajax
+        appropriate Ajax request with the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x#Ajax2.x-PureJavaScriptAPI">JavaScript Ajax
             API</a>, and passing the appropriate parameters using the <tt>params</tt> option like this: <tt>O$.ajax.request(this,
             event, {render: "form:component", listener: "MyBean.actionListener", params: {param1: "#{var1}", param2:
             "#{var2}"} });</tt></li>

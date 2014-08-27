@@ -4009,7 +4009,7 @@ If the <b><cite>DataTable</cite></b> component displays any gridlines or separat
     </li>
     <li>Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Though this
         can easily be solved by using the <u>&lt;o:loadBundle&gt;</u> component. See the <a
-                href="/display/OF/LoadBundle+2.x" title="LoadBundle 2.x">LoadBundle</a> documentation.
+                href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
     </li>
     <li>Component binding of <b><cite>DataTable</cite></b> <b><cite>and</cite></b> <b><cite>Column</cite></b> <b><cite>components
         cannot be used for session-scope bean</cite></b></li>

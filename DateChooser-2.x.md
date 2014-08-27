@@ -142,13 +142,13 @@
     Conversion is triggered on the <b>onchange</b> event and failed conversion does not block page submission. The error
     message is shown with the <b><cite>FloatingIconMessage</cite></b> component by default. You can add your own
     component, for example a OpenFaces-supplied <b><cite>Message</cite></b> component. For more information about
-    validation messages, see <a href="/display/OF/Validation+Framework+2.x" title="Validation Framework 2.x">Validation
+    validation messages, see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation-Framework-2.x">Validation
         Framework</a> documentation). At the moment, convertion errors are shown only if the client-side validation is
     turned on.</p>
 
 <p>You can use the <b><cite>javax.faces.convert.DateTimeConverter.CONVERSION</cite></b> property from
     Messages.properties to localize a conversion error message. For more details about message bundles, see <a
-            href="/display/OF/Validation+Framework+2.x" title="Validation Framework 2.x">Validation Framework</a>
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Validation-Framework-2.x">Validation Framework</a>
     documentation.</p>
 
 <h4><a name="DateChooser2.x-CustomizingtheAppearance"></a>Customizing the Appearance</h4>

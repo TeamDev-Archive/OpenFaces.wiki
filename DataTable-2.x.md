@@ -1546,7 +1546,7 @@
 <p>There are also many drop-down field specific attributes in the <u>&lt;o:dropDownFieldFilter&gt;</u> tag. These are
     attributes such as <b>buttonAlignment</b>, <b>listAlignment</b>, <b>listStyle</b>, <b>listItemStyle</b>, etc. They
     have the same meaning as their counterparts in the <b>&lt;o:dropDownField&gt;</b> tag. Please see the <a
-            href="/display/OF/DropDownField+2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/DropDownField-2.x#DropDownField2.x-CustomizingAppearance">DropDownField</a> documentation
     for the description of these attributes.</p>
 
 <h4><a name="DataTable2.x-UsingDynamicLoading"></a>Using Dynamic Loading</h4>

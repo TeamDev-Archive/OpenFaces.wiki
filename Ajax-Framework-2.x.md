@@ -35,8 +35,7 @@
     provided by the <tt>Ajax</tt> component. This is a non-visual component that can be attached to any other JSF
     component to reload other components when some particular event occurs. Actually the <b><cite>Ajax</cite></b>
     component has a wider purpose than just reloading components which makes it possible to perform dynamic page updates
-    to meet a wide range of scenarios that require Ajax page updates. Please see the <a href="/display/OF/Ajax+2.x"
-                                                                                        title="Ajax 2.x">Ajax
+    to meet a wide range of scenarios that require Ajax page updates. Please see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax
         component</a> documentation page for the detailed information on its capabilities and usage instructions.</p>
 
 <p>The OpenFaces components that have built-in Ajax features are configured to use Ajax by default. This is acceptable

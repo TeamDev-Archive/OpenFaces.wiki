@@ -37,14 +37,13 @@
 <p>You can turn on the Ajax mode and configure the button to reload the specified set of components instead of
     reloading the whole page by specifying its <b>render</b> attribute. This attribute is specified as a
     space-separated list of component Ids in the same way as the <b>render</b> attribute of the <b><cite><a
-            href="/display/OF/Ajax+2.x" title="Ajax 2.x">Ajax</a></cite></b> component. Specifying this attribute
+            href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component. Specifying this attribute
     will also make <b>action</b> and/or <b>actionListener</b> specified for the button to be executed during the
     Ajax request as well. If the Ajax mode is turned on for the button it doesn't submit data for form's components
     for processing on the server by default, so if you'd like to include some particular components into the Ajax
     request, for their data to be available during action execution or be saved through bindings, you can specify
     the <b>execute</b> attribute. Like the <b>render</b> attribute, this attribute is specified as a space-delimited
-    list of component Ids in the same way as for the <b><cite><a href="/display/OF/Ajax+2.x"
-                                                                 title="Ajax 2.x">Ajax</a></cite></b> component.
+    list of component Ids in the same way as for the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Ajax-2.x">Ajax</a></cite></b> component.
     Here's a simple example:</p>
 
 <div class="code panel" style="border-width: 1px;">

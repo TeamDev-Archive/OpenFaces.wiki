@@ -25,7 +25,7 @@
 <p><span class="image-wrap" style=""><img
         src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/compositefilter.png"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/compositeFilter/" class="external-link" rel="nofollow">Online
+    <a href="http://www.openfaces.org/demo/compositefilter/CompositeFilter.jsf">Online
         Demo</a></p>
 
 <h4><a name="CompositeFilter2.x-KeyFeatures"></a>Key Features</h4>

@@ -1394,8 +1394,7 @@
 
 <p>The <b><cite>CompositeFilter</cite></b> component can also be used as a standalone filter where the user-composed
     filter criteria can be used by the application code without explicit attachment to a table. Please read the full
-    information about using the composite filter on the <a href="/display/OF/CompositeFilter+2.x"
-                                                           title="CompositeFilter 2.x"><b><cite>CompositeFilter</cite></b>
+    information about using the composite filter on the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x"><b><cite>CompositeFilter</cite></b>
         documentation</a> page, and the sections below cover the details of using the simple filters.</p>
 
 <h5><a name="DataTable2.x-CustomizingFilteringOptions"></a>Customizing Filtering Options</h5>

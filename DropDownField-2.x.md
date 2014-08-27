@@ -33,7 +33,7 @@
 <p><span class="image-wrap" style=""><img
         src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/DropDownField%202.x/dropDownField.gif"
         style="border: 0px solid black"></span><br>
-    <a href="http://www.openfaces.org/demo/dropdown/" class="external-link" rel="nofollow">Online Demo</a>
+    <a href="http://www.openfaces.org/demo/dropdownfield/DropDownField_client.jsf">Online Demo</a>
 </p>
 
 

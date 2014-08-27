@@ -167,13 +167,10 @@
 
 <h5><a name="FileUpload2.x-HandlingtheUploadCompletionEvent"></a>Handling the Upload Completion Event</h5>
 
-<p>As noted above, the event upload completion listener receives one parameter of type <tt><a
-        href="http://fakedomain.com/../apiReference/org/openfaces/event/UploadCompletionEvent.html"
-        class="external-link" rel="nofollow">UploadCompletionEvent</a></tt>.</p>
+<p>As noted above, the event upload completion listener receives one parameter of type <tt>UploadCompletionEvent</tt>.</p>
 
 <p>The main method of interest in this class is the <tt>List&lt;FileUploadItem&gt; getFiles()</tt> method, which returns
-    a list of <tt><a href="http://fakedomain.com/../apiReference/org/openfaces/event/FileUploadItem.html"
-                     class="external-link" rel="nofollow">FileUploadItem</a></tt> instances, that specify all of the
+    a list of <tt>FileUploadItem</tt> instances, that specify all of the
     details about each uploaded file. Each <tt>FileUploadItem</tt> instance in this list has the following methods.</p>
 
 <div class="table-wrap">

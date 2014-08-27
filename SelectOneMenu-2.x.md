@@ -225,7 +225,7 @@
 </div>
 <p>In this example we use <b>itemPresentationColumn</b> attribute to specify that we want to display only color name
     value in selected value field. Below you can see results of using tag with <b>itemPresentationColumn</b>
-    attribute and without it<br>
+    attribute and without it.<br>
         <span class="image-wrap" style=""><img
                 src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/SelectOneMenu/2.png"
                 style="border: 1px solid black"></span> <span class="image-wrap" style=""><img

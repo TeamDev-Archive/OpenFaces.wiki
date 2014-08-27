@@ -194,8 +194,7 @@
             <td class="confluenceTd"> This attribute is effective only when the <b>render</b> attribute is specified.
                 The <b>execute</b> attribute allows specifying the set of components whose data should be submitted for
                 processing to the server during the Ajax request. This attribute is similar to the <b>render</b>
-                attribute of the <u>&lt;o:commandButton&gt;</u> tag (see the <a href="/display/OF/CommandButton+2.x"
-                                                                                title="CommandButton 2.x">CommandButton</a>
+                attribute of the <u>&lt;o:commandButton&gt;</u> tag (see the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CommandButton-2.x">CommandButton</a>
                 documentation for details).
             </td>
         </tr>

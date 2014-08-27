@@ -1279,8 +1279,7 @@
     <li>place filter components inside of the table or anywhere on the page,</li>
     <li>customize all aspects of filtering behavior including search condition, case sensitivity, etc.,</li>
     <li>customize all aspects of filters' visual appearance,</li>
-    <li>use the composite filter builder (the <b><cite><a href="/display/OF/CompositeFilter+2.x"
-                                                          title="CompositeFilter 2.x">CompositeFilter</a></cite></b>
+    <li>use the composite filter builder (the <b><cite><a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/CompositeFilter-2.x">CompositeFilter</a></cite></b>
         component) as a universal filter component to allow the user build complex filter criteria interactively.
     </li>
     <li>eaily add support for handling large data sets while utilizing all kinds of filters attached to the table.</li>

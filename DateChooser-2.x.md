@@ -161,7 +161,7 @@
 <p>Also, you can change the default <u><i>Today</i></u> and <u><i>None</i></u> labels by using the <b>todayText</b> and
     <u><i>noneText</i></u> attributes. In addition, you can specify whether&nbsp;to show
     the&nbsp;<b><cite>Calendar's</cite></b> footer by using a&nbsp;boolean <b>showFooter</b> attribute. For more details
-    about the <b><cite>Calendar</cite></b> component, see <a href="/display/OF/Calendar+2.x" title="Calendar 2.x">Calendar
+    about the <b><cite>Calendar</cite></b> component, see <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/Calendar-2.x">Calendar
         documentation</a>.</p>
 
 <p>In this example, the first day of the week is Sunday. French is used as a local language and France is used as a

@@ -51,7 +51,7 @@
     parameters in web.xml file or on a page-wide level using the <b><cite><a
             href="#AjaxFramework2.x-PageWideConfiguration">AjaxSettings</a></cite></b> component.</p>
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
 Resources from the <u>&lt;f:loadBundle&gt;</u> tag cannot be used inside Ajax-enabled components. Use <u>&lt;o:loadBundle&gt;</u>
 tag instead. See the <a href="https://github.com/TeamDev-Ltd/OpenFaces/wiki/LoadBundle-2.x">LoadBundle</a> documentation.
 </blockquote>

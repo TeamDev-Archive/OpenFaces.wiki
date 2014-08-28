@@ -406,7 +406,7 @@
 </p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
 As the <b><cite>Chart</cite></b> component generates the chart image on the server side, it's possible
                 to use only the <b>style</b> attributes (or the <b>textStyle</b> attribute for the <u>
                     &lt;o:chart&gt;</u> tag). Use of <b>styleClass</b> attributes for specifying CSS class names is not
@@ -787,7 +787,7 @@ As the <b><cite>Chart</cite></b> component generates the chart image on the serv
     pie chart, colors are applied clockwise.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
 Colors for data series and pie slices can be specified <em>only</em> as RGB values.
 </blockquote>
 
@@ -1081,7 +1081,7 @@ Colors for data series and pie slices can be specified <em>only</em> as RGB valu
     <b>onkeydown</b>, <b>onkeypress</b>, <b>onkeyup</b>.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
 Note that the keyboard events such as <b>onkeydown</b>, <b>onkeypress</b>, and <b>onkeyup</b> are fired
                 only if the <b><cite>ChartPopup</cite></b> component contains elements that provide these events, for
                 example <b><cite>HTMLInputText</cite></b>.

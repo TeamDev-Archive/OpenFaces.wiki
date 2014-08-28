@@ -137,7 +137,7 @@
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
     You can specify only non-null item value objects in any approach you use to specify drop-down list items.
 </blockquote>
 
@@ -695,7 +695,7 @@
 </div>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
     All style attributes for a multi-column drop-down list should be specified as the CSS "border" property but without
     the prefix "border:".
 </blockquote>

@@ -191,7 +191,7 @@
     <li><tt>getRemovedEventIds()</tt> – returns a non-null array of event Ids that should be removed from the database.
 
         <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
             Be sure to assign an ID for all events returned by the <tt>getAddedEvents()</tt> method.
         </blockquote>
 
@@ -506,7 +506,7 @@
     your backing bean to save the scroll position that might have been changted by the user.</p>
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
     All date/time formats are specified with the standard Java notation as specified by the <tt><a
         href="http://java.sun.com/j2se/1.5.0/docs/api/java/text/SimpleDateFormat.html" class="external-link"
         rel="nofollow">SimpleDateFormat</a></tt> class.

@@ -327,7 +327,7 @@
 
 
 <blockquote>
-<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/icons/alert.png">
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/warning.gif">
     The text set by the <b>message</b> and <b>details</b> attributes is not escaped and can contain HTML
     tags. Any user-entered text should be escaped prior to being used in these attributes.
 </blockquote>

@@ -82,12 +82,12 @@
 
 
 <pre class="code-java">&lt;o:singleFileUpload completionListener=<span class="code-quote">"#{FileUploadBean.uploadComplete}"</span>
-                  render=<span class="code-quote">"uploadedFilesSummary"</span>
-                  acceptedFileTypes=<span class="code-quote">"jpg png bmp jpeg gif"</span>
-                  acceptedMimeTypes=<span class="code-quote">"image/*"</span>/&gt;
+                    render=<span class="code-quote">"uploadedFilesSummary"</span>
+                    acceptedFileTypes=<span class="code-quote">"jpg png bmp jpeg gif"</span>
+                    acceptedMimeTypes=<span class="code-quote">"image/*"</span>/&gt;
 
-&lt;h:outputText id=<span class="code-quote">"uploadedFilesSummary"</span> value=<span class="code-quote">"#{FileUploadBean
-                                                                                                             .uploadedFilesSummary}"</span>/&gt;
+&lt;h:outputText id=<span>"uploadedFilesSummary"</span> value=<span>"#{FileUploadBean.
+                                                        uploadedFilesSummary}"</span>/&gt;
 </pre>
 
 
@@ -110,7 +110,8 @@
         <span>if</span> (file != <span>null</span>)
             totalUploadedSize += file.length();
     }
-    <span>return</span> uploadedFiles.size() + <span>" file(s) uploaded with a total length of "</span> + (totalUploadedSize / 1024) + <span>"Kb"</span>;
+    <span>return</span> uploadedFiles.size() + <span>" file(s) uploaded with a total"
+        + " length of "</span> + (totalUploadedSize / 1024) + <span>"Kb"</span>;
 }
 </pre>
 
@@ -539,7 +540,7 @@
     Here is FileUpload component which shows size and current uploaded size(only when upload in progress) of
     file in KB:
 <pre class="code-java">&lt;o:multipleFileUpload id=<span class="code-quote">"multipleFileUpload"</span>
-                      inProgressStatusText=<span class="code-quote">"{uploaded}/{size} KB[KB]"</span>
+                      inProgressStatusText=<span class="code-quote">"{uploaded}/{size}KB[KB]"</span>
                       uploadedStatusText=<span class="code-quote">"{size} KB[KB]"</span>
                       fileSizeLimitErrorText=<span class="code-quote">"{size}[KB] is too big"</span>/&gt;
 </pre>
@@ -704,8 +705,8 @@
       }
 &lt;/script&gt;
 &lt;o:multipleFileUpload completionListener=<span class="code-quote">"#{FileUploadBean.complete}"</span>
-                    onfileend=<span class="code-quote">"fileUploaded(event)"</span>
-                    onend=<span class="code-quote">"allFilesUploaded(event)"</span>
+                      onfileend=<span class="code-quote">"fileUploaded(event)"</span>
+                      onend=<span class="code-quote">"allFilesUploaded(event)"</span>
 /&gt;
 </pre>
 

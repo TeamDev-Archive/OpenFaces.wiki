@@ -238,7 +238,7 @@
 
 <ul class="alternate" type="square">
     <li><tt>FileUploadStatus.SIZE_LIMIT_EXCEEDED</tt> – file upload has terminated because file's size is bigger than
-        specified(as a context parameter in the web.xml or through attribute <b>fileSizeLimit</b>). |
+        specified(as a context parameter in the web.xml or through attribute <b>fileSizeLimit</b>).
     </li>
 </ul>
 

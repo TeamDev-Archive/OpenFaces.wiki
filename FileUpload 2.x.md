@@ -86,8 +86,8 @@
                     acceptedFileTypes=<span class="code-quote">"jpg png bmp jpeg gif"</span>
                     acceptedMimeTypes=<span class="code-quote">"image/*"</span>/&gt;
 
-&lt;h:outputText id=<span>"uploadedFilesSummary"</span> value=<span>"#{FileUploadBean.
-                                                        uploadedFilesSummary}"</span>/&gt;
+&lt;h:outputText id=<span>"uploadedFilesSummary"</span> value=<span>"#{FileUploadBean
+                                                 .uploadedFilesSummary}"</span>/&gt;
 </pre>
 
 
@@ -95,7 +95,8 @@
 
 
 <pre>
-<span>private</span> List&lt;FileUploadItem&gt; uploadedFiles = <span>new</span> ArrayList&lt;FileUploadItem&gt;();
+<span>private</span> List&lt;FileUploadItem&gt; uploadedFiles
+                                    = <span>new</span> ArrayList&lt;FileUploadItem&gt;();
 
 <span>public</span> void uploadComplete(UploadCompletionEvent e) {
     uploadedFiles.addAll(e.getFiles());
@@ -111,7 +112,7 @@
             totalUploadedSize += file.length();
     }
     <span>return</span> uploadedFiles.size() + <span>" file(s) uploaded with a total"
-        + " length of "</span> + (totalUploadedSize / 1024) + <span>"Kb"</span>;
+           + " length of "</span> + (totalUploadedSize / 1024) + <span>"Kb"</span>;
 }
 </pre>
 

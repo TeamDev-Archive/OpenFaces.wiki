@@ -1,18 +1,19 @@
 <p>TOCSTART</p>
 <div>
     <ul>
+        <li><a href="#FileUpload2.x-KeyFeatures">Key Features</a></li>
         <li><a href="#FileUpload2.x-DeclaringtheFileUploadFilter">Declaring the File Upload Filter</a></li>
         <li><a href="#FileUpload2.x-GeneralUsage">General Usage</a></li>
         <ul>
             <li><a href="#FileUpload2.x-StoringUploadedFiles">Storing Uploaded Files</a></li>
             <li><a href="#FileUpload2.x-HandlingtheUploadCompletionEvent">Handling the Upload Completion Event</a></li>
-            <li><a href="#FileUpload2.x-RestrictingtheMaximumFileSize">Restricting the Maximum File Size</a></li>
+            <li><a href="#FileUpload2.x-RestrictingMaximumFileSize">Restricting the Maximum File Size</a></li>
             <li><a href="#FileUpload2.x-AdditionalCustomizations">Additional Customizations</a></li>
         </ul>
         <li><a href="#FileUpload2.x-SingleFileUploadstructure">Single File Upload structure</a></li>
         <li><a href="#FileUpload2.x-AppearanceCustomization">Appearance Customization</a></li>
         <ul>
-            <li><a href="#FileUpload2.x-Addingfile%28s%29withdraganddropfeature.">Adding file(s) with drag and drop
+            <li><a href="#FileUpload2.x-AddingFileWithDragAndDropFeature">Adding file(s) with drag and drop
                 feature.</a></li>
             <li><a href="#FileUpload2.x-Externalbrowsebuttonfeature.">External browse button feature.</a></li>
             <li><a href="#FileUpload2.x-Showinpopupfeature.">Show in popup feature.</a></li>
@@ -20,9 +21,9 @@
         <li><a href="#FileUpload2.x-ClientSideEvents">Client-Side Events</a></li>
         <li><a href="#FileUpload2.x-ClientSideAPI">Client-Side API</a></li>
         <ul>
-            <li><a href="#FileUpload2.x-ClientSideAPIforsingle%3F%3FFileUpload%3F%3F">Client-Side API for single
+            <li><a href="#FileUpload2.x-ClientSideApiForSingleFileUpload">Client-Side API for single
                 <b><cite>FileUpload</cite></b></a></li>
-            <li><a href="#FileUpload2.x-ClientSideAPIformultiple%3F%3FFileUpload%3F%3F">Client-Side API for multiple <b><cite>FileUpload</cite></b></a>
+            <li><a href="#FileUpload2.x-ClientSideApiForMultipleFileUpload">Client-Side API for multiple <b><cite>FileUpload</cite></b></a>
             </li>
         </ul>
     </ul>
@@ -36,6 +37,24 @@
 <p><img src="https://github.com/RomanPerin/TestRepository/blob/master/resources/File_Upload.jpg">
     <br>
     <a href="http://www.openfaces.org/demo/">Online Demo</a></p>
+
+
+
+<h4><a name="FileUpload2.x-KeyFeatures"></a>Key Features</h4>
+
+<ul>
+    <li><a href="#FileUpload2.x-RightExtension">Adding files with right extension</a></li>
+    <li><a href="#FileUpload2.x-StoringUploadedFiles">Changing the upload directory</a></li>
+    <li><a href="#FileUpload2.x-RestrictingMaximumFileSize">Specifying a maximum size of the files which can be uploaded</a></li>
+    <li><a href="#FileUpload2.x-AddingFileWithDragAndDropFeature">Adding files by dragging from out of browser</a></li>
+    <li><a href="#FileUpload2.x-ClientSideApiForSingleFileUpload">Single FileUpload</a></li>
+    <li><a href="#FileUpload2.x-ClientSideApiForMultipleFileUpload">Multiple FileUpload</a></li>
+
+</ul>
+
+
+
+
 
 
 <h4><a name="FileUpload2.x-DeclaringtheFileUploadFilter"></a>Declaring the File Upload Filter</h4>
@@ -68,12 +87,12 @@
 <p>There are also some optional application context parameters, which are related to various aspects of functionality of
     all <b><cite>FileUpload</cite></b> components used in the application. See the <a
             href="#FileUpload2.x-StoringUploadedFiles">Storing Uploaded Files</a> and <a
-            href="#FileUpload2.x-RestrictingtheMaximumFileSize">Restricting the Maximum File Size</a> sections below.
+            href="#FileUpload2.x-RestrictingMaximumFileSize">Restricting the Maximum File Size</a> sections below.
 </p>
 
 <h4><a name="FileUpload2.x-GeneralUsage"></a>General Usage</h4>
 
-<p>The file upload component lets the user upload file(s) on server There are two file upload components available: for
+<p>The file upload component lets the user upload file(s) on server. There are two file upload components available: for
     single file upload - <u>&lt;o:singleFileUpload&gt;</u> and for multiple file upload - <u>&lt;o:multipleFileUpload&gt;</u>.
     These components have a lot in common, so if it is not explicitly said that they have differences, they, eventually,
     haven't.</p>
@@ -134,7 +153,7 @@
     have the attribute <b>render</b>, which re-render components when upload completes.<br>
     The example above shows how to use this attribute to update the page with Ajax to reflect the uploaded files.</p>
 
-<p>To allow to add files only with right extension the <b>acceptedFileTypes</b> attribute is used. You can specify
+<p><a name="FileUpload2.x-RightExtension"></a>To allow to add files only with right extension the <b>acceptedFileTypes</b> attribute is used. You can specify
     file's extensions for which upload is allowed. To simplify for user to find <b><cite>FileUpload</cite></b>
     component's supported extensions in file dialog window, the <b>acceptedMimeTypes</b> attribute is used.</p>
 
@@ -230,7 +249,7 @@
     from the temporary directory. The <b><cite>FileUpload</cite></b> component does not automatically remove these files
     from this directory.</p>
 
-<h5><a name="FileUpload2.x-RestrictingtheMaximumFileSize"></a>Restricting the Maximum File Size</h5>
+<h5><a name="FileUpload2.x-RestrictingMaximumFileSize"></a>Restricting the Maximum File Size</h5>
 
 <p>By default, the size of the files which can be uploaded with <b><cite>FileUpload</cite></b> component is not limited.
     To limit the size of files to some value, you can specify <b><cite>FileUpload</cite></b> component's attribute <b>fileSizeLimit</b>
@@ -548,7 +567,7 @@
 </blockquote>
 
 
-<h5><a name="FileUpload2.x-Addingfile%28s%29withdraganddropfeature."></a>Adding file(s) with drag and drop feature.</h5>
+<h5><a name="FileUpload2.x-AddingFileWithDragAndDropFeature"></a>Adding file(s) with drag and drop feature.</h5>
 
 <p>This feature is allow users to add files by dragging from out of browser (For example: file manager or desktop). It
     is supported only for browsers, which fully support HTML5 File API such as Chrome and Firefox.
@@ -716,12 +735,12 @@
 <h4><a name="FileUpload2.x-ClientSideAPI"></a>Client-Side API</h4>
 
 
-<h5><a name="FileUpload2.x-ClientSideAPIforsingle%3F%3FFileUpload%3F%3F"></a>Client-Side API for single <b><cite>FileUpload</cite></b>
+<h5><a name="FileUpload2.x-ClientSideApiForSingleFileUpload"></a>Client-Side API for single <b><cite>FileUpload</cite></b>
 </h5>
 
 <p>There is a only one method for single FileUpload component: getFile() which returns a current File object.</p>
 
-<h5><a name="FileUpload2.x-ClientSideAPIformultiple%3F%3FFileUpload%3F%3F"></a>Client-Side API for multiple <b><cite>FileUpload</cite></b>
+<h5><a name="FileUpload2.x-ClientSideApiForMultipleFileUpload"></a>Client-Side API for multiple <b><cite>FileUpload</cite></b>
 </h5>
 
 <p>All client-side API methods for the <u>&lt;o:multipleFileUpload&gt;</u> tag are listed in the following table:</p>

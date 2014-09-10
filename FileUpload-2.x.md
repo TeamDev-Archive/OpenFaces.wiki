@@ -87,7 +87,7 @@
                     acceptedMimeTypes=<span class="code-quote">"image/*"</span>/&gt;
 
 &lt;h:outputText id=<span>"uploadedFilesSummary"</span> value=<span>"#{FileUploadBean
-                                                 .uploadedFilesSummary}"</span>/&gt;
+                                                .uploadedFilesSummary}"</span>/&gt;
 </pre>
 
 
@@ -96,7 +96,7 @@
 
 <pre>
 <span>private</span> List&lt;FileUploadItem&gt; uploadedFiles
-                                    = <span>new</span> ArrayList&lt;FileUploadItem&gt;();
+                                      = <span>new</span> ArrayList&lt;FileUploadItem&gt;();
 
 <span>public</span> void uploadComplete(UploadCompletionEvent e) {
     uploadedFiles.addAll(e.getFiles());

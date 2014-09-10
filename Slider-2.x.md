@@ -18,8 +18,8 @@
     handle, bar, ticks and ticks labels, text field and increase/decrease buttons, which can add-on.</p>
 
 <p><span class="image-wrap" style="">
-    <img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/main.png"
-         style="border: 0px solid black"></span><br>
+<img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/slider/main.png"
+     style="border: 0px solid black"></span><br>
     <a href="http://www.openfaces.org/demo/slider/" class="external-link" rel="nofollow">Online Demo</a></p>
 
 
@@ -62,8 +62,8 @@
 
 
 <pre>
-    &lt;o:slider value=<span>"#{AjaxSettings.transparency}"</span> minValue=<span>"0"</span>
-              maxValue=<span>"1"</span> minorTickSpacing=<span>"0.1"</span>/&gt;
+&lt;o:slider value=<span>"#{AjaxSettings.transparency}"</span> minValue=<span>"0"</span>
+          maxValue=<span>"1"</span> minorTickSpacing=<span>"0.1"</span>/&gt;
 </pre>
 
 <p>A <tt>Slider</tt> component has big and small ticks. Big ticks has labels which has the same type as value of slider.
@@ -149,8 +149,8 @@
 
 
 <pre>
-    &lt;o:slider orientation=<span>"vertical"</span> ticksAlignment=<span>"center"</span>
-              fillDirection=<span>"fromEnd"</span>/&gt;
+&lt;o:slider orientation=<span>"vertical"</span> ticksAlignment=<span>"center"</span>
+          fillDirection=<span>"fromEnd"</span>/&gt;
 </pre>
 
 

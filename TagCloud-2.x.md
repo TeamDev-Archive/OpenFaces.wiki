@@ -140,7 +140,7 @@
 <pre><span>public</span> void processAction(AjaxActionEvent event) {
     TagCloud cloud = (TagCloud) event.getComponent();
     Map&lt;<span>String</span>, <span>Object</span>&gt; requestMap = FacesContext.getCurrentInstance()
-                                     .getExternalContext().getRequestMap();
+                                   .getExternalContext().getRequestMap();
     <span>// Get the selected item
     </span>ExampleItemClass item = (ExampleItemClass) requestMap.get(cloud
                                                          .getVar());

@@ -34,7 +34,7 @@
 <p>The <b><cite>FileUpload</cite></b> component allows adding the single and multiple file upload capability
     to your applications.</p>
 
-<p><img src="https://github.com/RomanPerin/TestRepository/blob/master/resources/File_Upload.jpg">
+<p><img src="https://github.com/TeamDev-Ltd/OpenFaces/blob/master/wikiResources/FileUpload%202.x/UploadFile_In_DataTable.png">
     <br>
     <a href="http://www.openfaces.org/demo/">Online Demo</a></p>
 

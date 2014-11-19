@@ -522,7 +522,7 @@
 <p>In most cases, the width of the drop-down list is the same as the width of the <b><cite>DropDownField</cite></b>
     component itself. However, if the content of the list is too wide to fit in the <b><cite>DropDownField</cite></b>,
     the width of the drop-down list can exceed the width of the component. In this case, you can specify alignment of
-    the drop-down list with the <b>listAlignment</b> attribute by setting its value to <i>"left"</i> (default) or <i>"right"</i>.
+    the drop-down list with the <b>listAlignment</b> attribute by setting its value to <i>"left"</i> (default), <i>"right"</i> or <i>"justified"</i>.
     The default left alignment means that the left edge of the drop-down list is aligned with the left edge of the
     <b><cite>DropDownField</cite></b> component.</p>
 

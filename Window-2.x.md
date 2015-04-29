@@ -124,7 +124,7 @@
 </ul>
 
 
-<h2><a name="Window2.x-Autosizing">Autosizing</a></h2><p>By default the size of the window does not depend on the content displayed therein. In particular, if the size of the
+<h6><a name="Window2.x-Autosizing">Autosizing</a></h6><p>By default the size of the window does not depend on the content displayed therein. In particular, if the size of the
     content exceeds the size of the window then the window displays the scroll-bars to be able to scroll through the
     entire content. It is possible, however, to make the window adjust its size to the size of its content automatically
     by setting its <b>autosizing</b> attribute to the value of <i>"on"</i>. Note that if the window's dragging
